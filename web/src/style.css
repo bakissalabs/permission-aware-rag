@@ -1,0 +1,276 @@
+:root {
+  --bg: #f7f7f5;
+  --panel: #ffffff;
+  --text: #1c1d1f;
+  --muted: #62656b;
+  --line: #dcdcd8;
+  --accent: #2456c9;
+  --accent-text: #ffffff;
+  --cite-bg: #e6edfb;
+  --warn-bg: #fbf3e3;
+  --warn-text: #7a5208;
+  --refusal: #8a8d93;
+  --error: #b3261e;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #131416;
+    --panel: #1c1e21;
+    --text: #e8e8e6;
+    --muted: #a0a3a9;
+    --line: #34373c;
+    --accent: #7aa2f7;
+    --accent-text: #0d1220;
+    --cite-bg: #22304d;
+    --warn-bg: #3a2f17;
+    --warn-text: #f0c97a;
+    --refusal: #8f939a;
+    --error: #f2b8b5;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem clamp(1rem, 4vw, 2rem);
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  display: flex;
+  gap: 0.5rem;
+  align-items: baseline;
+}
+
+.who {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  font-size: 0.9rem;
+  min-width: 0;
+}
+
+select,
+input,
+button {
+  font: inherit;
+  color: inherit;
+}
+
+select {
+  max-width: 100%;
+  min-width: 0;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 1.25rem clamp(1rem, 4vw, 2rem) 2rem;
+}
+
+.identity {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+.identity strong {
+  color: var(--text);
+}
+
+.ask {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.ask input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+.ask input:focus-visible,
+select:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.ask button {
+  padding: 0.65rem 1.1rem;
+  border: 0;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--accent-text);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ask button:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.75rem 0 1.25rem;
+}
+
+.chip {
+  padding: 0.25rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  font-size: 0.85rem;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.error {
+  color: var(--error);
+}
+
+.answers {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.answer {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1rem 1.1rem;
+}
+
+.answer h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.answer .text {
+  margin: 0 0 0.75rem;
+}
+
+.answer.refused .text {
+  color: var(--refusal);
+  font-style: italic;
+}
+
+.cite {
+  display: inline-block;
+  min-width: 1.4em;
+  margin: 0 0.1em;
+  padding: 0 0.3em;
+  border-radius: 4px;
+  background: var(--cite-bg);
+  color: var(--accent);
+  font-size: 0.8em;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  vertical-align: 0.1em;
+}
+
+.sources {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.source {
+  border-top: 1px solid var(--line);
+  padding-top: 0.5rem;
+  font-size: 0.88rem;
+}
+
+.source:target {
+  background: var(--cite-bg);
+  border-radius: 6px;
+}
+
+.source header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+  align-items: baseline;
+}
+
+.source .meta {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.badge {
+  padding: 0 0.4rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  background: var(--warn-bg);
+  color: var(--warn-text);
+}
+
+.source p {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.footnote {
+  margin-top: 0.75rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+footer {
+  padding: 1rem clamp(1rem, 4vw, 2rem);
+  font-size: 0.8rem;
+  text-align: center;
+}

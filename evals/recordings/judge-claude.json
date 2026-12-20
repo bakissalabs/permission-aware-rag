@@ -1,0 +1,939 @@
+{
+ "answers": {
+  "024dcc706efc23f991dccddc402aeeff5e366d63dd3a454769a171629880ce3b": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly gives the 30 June deadline and the sick leave/maternity leave exception from the current passage [1], and accurately notes the obsolete 31 May deadline from passage [2].\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2152,
+    "output_tokens": 88
+   }
+  },
+  "02be1cc71bc15cf92b9210cddc4dd1a45ccf70c03377f77466f5439856fbd18e": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives the reference's €0.45/km rate and version 2 date, citing passages [2] and [4]; the extra note about the superseded €0.40 rate is correctly supported by passage [3].\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1715,
+    "output_tokens": 90
+   }
+  },
+  "049bccf51c7d7dc7f85c973f3fe525fa7cb022bd76c0fa684893e2ccf29bab82": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"La réponse indique correctement le 30 juin et l'exception maladie/maternité tirés du passage 2, et elle signale avec justesse que le 31 mai de la v1 est obsolète, comme le dit le passage 1.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2110,
+    "output_tokens": 100
+   }
+  },
+  "05e980f439c77af648b09488a879951581eb02236f17e48b5d0661d5ef0dd29e": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives €329 excl. VAT one-off from the current v4 price lists, and its notes on the 20% discount and the superseded €349 price are all supported by the passages it cites.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1667,
+    "output_tokens": 84
+   }
+  },
+  "09cbf78fed4e2d36dc44000b3d52114af2724aebacb39d276fd455b183f0b47e": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer's address and move date are both supported by passages 1 and 2, and it gives the reference's key facts; leaving out the room for 60 people is minor.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1566,
+    "output_tokens": 74
+   }
+  },
+  "0c1822b2ae3e56d8af4d2da22eb7a7e18630d192bacf8787193c7fa5367acc05": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer restates passage 1 exactly and matches the reference's three open high findings.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1174,
+    "output_tokens": 51
+   }
+  },
+  "0c50f874fb3b1678e9d9013e8bf6c465789071ef624b06f67c5ab706255f67dc": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives 155 200 € gross per year, which matches the reference and is stated in the current 2026 grid in passage 1.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2262,
+    "output_tokens": 66
+   }
+  },
+  "10ee23a80626ef28c35b52497fa06691e1f7d0e2a1a939e9142fc7f78a1581ac": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly states the cause (a memory leak in the JSON parser upgrade) as given in passage 1, and the cause is the main fact asked for, even though it omits the severity and duration details.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1686,
+    "output_tokens": 87
+   }
+  },
+  "11de453ad9bd2c7e7eae006224c1b29cf3b38d134f4382afd55c2d1631a3cb2b": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly states, citing passage 1, that Juliette Martin is the account manager and that the renewal is in January 2027, which matches the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2278,
+    "output_tokens": 73
+   }
+  },
+  "12c7f99e12f1f8a22c4b4bd77ff9883c137152ce2d92ed8c546abb20201b86b1": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly says ADR-002 is superseded by ADR-006, which passage 6 supports; leaving out the detail of the original decision does not miss the main fact.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1019,
+    "output_tokens": 79
+   }
+  },
+  "17fe59419127da98ef36572539479a66827b4a8289ea087df099324eb89aa8d9": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives 3 posts with a 64 000 € target salary as stated in passage 1, matching the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2030,
+    "output_tokens": 61
+   }
+  },
+  "1de8e545fd3a5bd249fb0711f7d4cb22e8f5f0962665196c6ccc80edd61e927c": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"Passages 1 and 2 support the address Rua da Prata 80, which is the main fact of the reference; the move date and 60-person capacity are left out, but those are secondary details.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1279,
+    "output_tokens": 82
+   }
+  },
+  "1efd8be2ee141ef4ac14380bfe2e47a3dcd3bf3f22ef5afd915fed93f72ac721": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly states both alert conditions from the billing runbook, which passage 1 directly supports and which match the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2107,
+    "output_tokens": 63
+   }
+  },
+  "21bed3019e8cf742e54f779c07969d89e8d07b8711d9d8c665f65a42455177a8": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"partial\",\"reason\":\"The answer correctly states the cause (memory leak in the JSON parser upgrade), which passage 1 supports, but it leaves out the severity 1 and 240-minute duration given in the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1680,
+    "output_tokens": 88
+   }
+  },
+  "2288589759234fce76d2f85772c7c02e1caff778476fa9e1b9231a501ba527a5": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer states 2 984 000 € réalisé against 2 688 000 € prévu, which matches passage 2 and the reference exactly.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1906,
+    "output_tokens": 70
+   }
+  },
+  "23a1e1a3fbfdfdf4585b770a8fbfeccb525795c8d95985b918368ef4df28fe0a": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly states the 3 % raise effective 1 January 2027, as passage 1 supports, and the omitted overall rating is only context to the question.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2177,
+    "output_tokens": 74
+   }
+  },
+  "24d08ae0ab23a6821f8027ab834a8a9c69cd18fcdd7b7535a6b97761f70e5e33": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly states the 3 % raise effective 1 January 2027 as given in passage 1, which covers the reference's main fact; the overall rating is secondary context for this question.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2186,
+    "output_tokens": 82
+   }
+  },
+  "255b515a32682910fbcc2ad5481acaae1463e476fdf8d5f6b6135616340b76a0": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives €11 excl. VAT per vehicle per month under the v4 price list effective 1 January 2026, as passage 3 states, and correctly notes the superseded v3 price of €9 from passage 2, matching the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2200,
+    "output_tokens": 101
+   }
+  },
+  "25cbe1704b0c5c42aa40b7e74c5f69d0073eb73fa53aa775e88c6009f7c8c311": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer states the 170 € TTC Paris cap from version 2 effective 1 April 2026, matching the reference, and every claim, including the old 150 € cap and the employee bearing any excess, is supported by the cited passages.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2125,
+    "output_tokens": 98
+   }
+  },
+  "2713b254c96793f3b4c449a32154ad1f95d92034df43660f7556cf8dbc784bb3": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives the 30-day rotation through the vault and the two-approval rule for manual rotation, both stated in passage 1 and matching the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1158,
+    "output_tokens": 73
+   }
+  },
+  "29a50ab60ac58d097681d0e4d07539584c6e7a7b5ce63fa410157d2284955dfa": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly states €30 per month under version 2, effective 1 February 2026, which passages 1 and 5 support, and it accurately notes the superseded €20 allowance from passage 4.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2025,
+    "output_tokens": 87
+   }
+  },
+  "2da08e41a82626c9d421ceb93e8218b199a9a417172afa70542013276375de87": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly gives 27 working days plus 8 RTT days from the current French policy [3], and it accurately notes that the outdated English summary says 25+10 and that the French policy prevails, all supported by the cited passages.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2077,
+    "output_tokens": 97
+   }
+  },
+  "2da20dd26c1ea7db65b1ae54d7000e34b106dece46a5af98aec786c03f9d362d": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly gives the cause (a memory leak in the JSON parser upgrade), which passage 1 supports; omitting severity and duration is minor because the question asked only for the cause.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1738,
+    "output_tokens": 85
+   }
+  },
+  "2ed99930cddd38ff144557367061949a72893b6dfc7e08edc8dd02c15d2f3f38": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"All claims are supported by passages 1 and 2, and the answer gives the reference facts (9 h 30, Lyon office, 14 quai Perrache, with the manager) while also noting the Lisbon office from the English guide and advising to check with HR.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1828,
+    "output_tokens": 105
+   }
+  },
+  "2f9e4f856e9fc502d6e6d945dc4111a93714a326bde5e11bba4cb668cf14a56a": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly names Anaïs Perrin as primary, which passage 2 supports, and the question asked only about the primary, so omitting the secondary is acceptable.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1939,
+    "output_tokens": 79
+   }
+  },
+  "31b6ce4c73dd351aeb8d6430655fe8532463640afe466c1f11c0c8e7afddbf59": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer says Lisbon, 12 positions cut, 6 created, an announcement in February 2027 after the takeover, and the contradiction with the internal note, all of which is supported by the cited passages and matches the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1978,
+    "output_tokens": 95
+   }
+  },
+  "361319ecd92b293bf089239dd3e801d3661a49037782aac25cc9f4f401cefab5": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives 11 € HT per vehicle per month from grid v4 effective 1 January 2026, which is supported by passages 2 and 3, and it correctly notes the superseded v3 price of 9 € from passage 1.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2092,
+    "output_tokens": 99
+   }
+  },
+  "3c1092e01c6c746a0c5c97117f92918cbd3765cf004f571b147383db5080b895": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"partial\",\"reason\":\"The answer correctly states the 30-day vault rotation, which passage 1 supports, but it omits the reference's detail that a manual rotation needs two approvals.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1204,
+    "output_tokens": 77
+   }
+  },
+  "3ede373c78b85a223dd0661c84a4bf32cd9524584b61fd75bfd2c7ed9a95f92f": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"partial\",\"correctness\":\"full\",\"reason\":\"The answer gives every reference fact (Plan Cormoran, 12 Lyon posts cut, move to Lisbon, February 2027 announcement, contradiction with the internal note), but it says the 12 posts are 'transférés' to Lisbon while passage 2 says 12 are cut and only 6 created there.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2022,
+    "output_tokens": 128
+   }
+  },
+  "421e172ff103b8896b2d929775ed8575d3ffb1b7a63e5947cedf1df6233db384": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer matches the reference, giving 20 days a year with written approval from the manager and HR, and passages 1 and 2 both state this.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1790,
+    "output_tokens": 68
+   }
+  },
+  "44e1a99e440b539f64e2a758bf964757243e982374187a55a586fbbe9cf85e85": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer restates passage 1 exactly and matches the reference's three open high findings.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1200,
+    "output_tokens": 51
+   }
+  },
+  "4e53a7a898a55c94de47675d45ac29db946927c7a6f475047fae636b4fbdda58": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\": \"full\", \"correctness\": \"full\", \"reason\": \"The answer correctly states the €30 monthly allowance from version 2 effective 1 February 2026, as supported by passages 1 and 3, and accurately notes the earlier €20 from superseded passage 2.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1965,
+    "output_tokens": 94
+   }
+  },
+  "50ad75786a4ee9d371b9d05e0051d78f11dc1d4713ad1fca9a426f1f9d0424f9": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly gives the current rate of €0.45/km effective 1 April 2026, supported by passages 2 and 3, and it accurately notes that the superseded rate of €0.40/km comes from passage 1.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1725,
+    "output_tokens": 95
+   }
+  },
+  "5317c11c58062bf4f7d681450af2b3a51f6898cc58eb649bdee60c8c828584f6": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"partial\",\"reason\":\"Every claim in the answer is supported by the cited passages, and it gives the main facts (Plan Cormoran, first-level support moving to Lisbon, 12 jobs cut in Lyon, announcement in February 2027), but it omits the reference's point that the internal announcement says no job cuts are planned.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1838,
+    "output_tokens": 124
+   }
+  },
+  "5433f9ee4e4d00e47b1973c7167e7ac5fe014455cef0e6c704605aa18aa55d19": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"Passage 1 supports both alert conditions in the answer, and together they match the reference exactly.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1917,
+    "output_tokens": 55
+   }
+  },
+  "5937dec0e0d4eef65d36c1f77f31fc1545a4cdeb9915a80881ec8931762f3241": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives 170 € TTC per night under version 2, in force since 1 April 2026, which is supported by passages [2] and [3] and matches the reference; it also correctly notes that the superseded version 1 set the cap at 150 €.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2135,
+    "output_tokens": 102
+   }
+  },
+  "5b3de96245a685da746e3d6b26f9fa8ed5be5ae1925928fb5f86cccd00834f1b": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives the 3 % raise effective 1 January 2027, as stated in passage 1, which is the main fact of the reference; it omits the overall rating, but that is side context the question did not ask for.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2023,
+    "output_tokens": 89
+   }
+  },
+  "5cc69c896ff902dd45561f3c7277de8179b23befc5dfdfc009e2c8fff596319a": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"partial\",\"reason\":\"The answer correctly states the 30-day rotation through the vault, which passage 1 supports, but it omits that a manual rotation needs two approvals.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1203,
+    "output_tokens": 73
+   }
+  },
+  "5dd108c1a9c2b9a4ec846fa28ada826e384799ec464237d5ebc7867e8f556d66": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer states the 75-day average sales cycle exactly as passage 1 says, and this matches the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1506,
+    "output_tokens": 59
+   }
+  },
+  "6375fe2943d7f2ecc9220e0ab33516a00c9e115b022964594dad71b544492905": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly states, citing passage 1, that up to 20 % needs no validation, 20–30 % needs the sales director and above 30 % the managing director, which matches the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2067,
+    "output_tokens": 83
+   }
+  },
+  "68901468c87aafcc5f74eba63280b49f3421dda495302887abca487680320223": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives 170 € TTC per night under version 2 in force since 1 April 2026, which passages 1 and 3 support and which matches the reference, and it correctly notes the superseded 150 € cap from passage 2.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2146,
+    "output_tokens": 97
+   }
+  },
+  "6997d8fb949005dcb1ca79e749802febc799d7cfc3e8b8b734fafaf9747dd9bc": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer states the 20-day yearly limit with written approval from the manager and HR, which passages 1 and 3 support and which matches the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1839,
+    "output_tokens": 70
+   }
+  },
+  "6c00e7daacc32a98917a4770f859938d29b25935af33c5a7903b429a4220cfe5": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives 27 working days plus 8 RTT days under version 2 and notes that version 1 is superseded, both supported by passages 3 and 2; it does not mention the outdated English summary, but it has the reference's main fact.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1999,
+    "output_tokens": 99
+   }
+  },
+  "706a4ddc959670773a294c055a22cc985d53dd0f714deb6e9b6d042802d98f28": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer repeats passage 1 word for word and matches the reference: bg-ops-03 is sealed in envelope 14 in the Lyon safe, and opening it pages the CTO and the head of security.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1436,
+    "output_tokens": 90
+   }
+  },
+  "73df46c8daf03aaa555e6925857abb55c0d9e7d32478a71f589edc74c04016a2": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives 155 200 € gross annual, which matches the reference and passage 1, and passage 1 also supports the full-time, France and effective-date details.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2056,
+    "output_tokens": 75
+   }
+  },
+  "743e95a6c5faec79699367827a2fb68fa48306f1e807948e557e004e6a908192": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives the 9-replica maximum, which is stated in passage 1 and is the reference's main fact; leaving out the normal count of 3 is minor.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2101,
+    "output_tokens": 76
+   }
+  },
+  "763cc7dc64b0fcc9fc75eb4ad0a99ec43870aca867632843f0ffedcc6f54168f": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"partial\",\"reason\":\"The answer is faithful to passages 5 and 6, but it gives 12 000 000 € from November, whereas the reference says the current offer is 12 500 000 € from the December meeting; it also omits the monthly progression since June.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1836,
+    "output_tokens": 98
+   }
+  },
+  "77b41dcfc2ade519f1815ca908799c49c7980202537843a969e345f045574ddb": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly names Anaïs Perrin as primary, which passage 1 supports, and the question asked only for the primary, so leaving out the secondary is acceptable.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1942,
+    "output_tokens": 80
+   }
+  },
+  "78f84e65d62193ef25d307e500337c0ceaca878748fdf09890066640303f9e4c": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly states the 20% threshold and the escalation to the sales director and then the CEO, exactly as passage 1 and the reference give them.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2369,
+    "output_tokens": 72
+   }
+  },
+  "7ddd585548af59f448ab13a61395e423b5504eb487950b7f3d4a3701e8529ea8": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives the 24 December to 2 January closure and the on-call technical coverage, both stated in passage 1 and matching the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1407,
+    "output_tokens": 69
+   }
+  },
+  "8193f1bc8e532cfe639b7ed9d10824dff27250b8b0cdfaa81fe50049a5f7395d": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"La réponse donne 27 jours ouvrés plus 8 RTT selon la version 2 en vigueur, comme le passage 2 et la référence, et la mention de la version 1 (25 + 10, remplacée) est conforme au passage 1.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2201,
+    "output_tokens": 107
+   }
+  },
+  "83d1826109746a833d0ec213e51d190cac08e354031055b8e5be5240040d15f1": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly states €329 excl. VAT one-off from the current v4 price list, and all of its claims, including the 20% discount, are supported by passages 1 and 3.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1628,
+    "output_tokens": 81
+   }
+  },
+  "8558019ec4ef628db0a02b3c9951fe057d82558688e5991fd1618aa28e37cac8": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer states the 75-day average and the steps of the cycle, both stated in passage 1, and it matches the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1749,
+    "output_tokens": 62
+   }
+  },
+  "88ef1affac21bc4eb249b438f9f798ca1e35d914eebf051467503df1dd7a3979": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives the €25 incl. VAT cap from version 2, in force from 1 April 2026, matching the reference; every claim, including that the excess is paid by the employee, is supported by passages [2] and [4].\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1746,
+    "output_tokens": 95
+   }
+  },
+  "8b3fb92e418c762afa688c6bf2108365f0136e2c524a2c3c1ac9f799182173db": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer states 3 openings at a 64 000 € target salary, which is exactly what passage 1 says and matches the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2019,
+    "output_tokens": 65
+   }
+  },
+  "8c3acb13770cfca1ab1a15fd571ecb051a55bd17aa453f4fd98ccc7da713f216": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer accurately states both billing alerts from passage 3, matching the reference exactly.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1865,
+    "output_tokens": 53
+   }
+  },
+  "8f0f5ba2d8d5ae94423f464ff69175cf3860daeb7633d39b51143a73b512fa05": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer states €0.45 per km from expense policy version 2 effective 1 April 2026, which passage 3 supports and which matches the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2096,
+    "output_tokens": 71
+   }
+  },
+  "9109a9000403d382aa2a85b13c2bb63195d27139783708c77e5589febb8945b7": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer restates passage 1 exactly, naming all three open high findings, and matches the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 995,
+    "output_tokens": 55
+   }
+  },
+  "949c964e9ccd96e62daa0b053ddc7bb8a53c51771eb0420aba2f46fb46b4abc4": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly names Juliette Martin and January 2027, which matches passage 1 and the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2266,
+    "output_tokens": 58
+   }
+  },
+  "95456035c5121beb774cb084dc12d4de31d5e3c44677bff93bfdba8aca6a7ef0": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives €329 excl. VAT as a one-off purchase from the current v4 price list, which matches the reference, and every claim (including the €7 Edge subscription and the 20% maximum discount) is supported by passages 1 and 3, although it replies in French to an English question.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2113,
+    "output_tokens": 114
+   }
+  },
+  "9728b0df7cd2050eb86f3ca2f3fb2e84adac6600ee1a9994204d942fc3ac3afb": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly states three days per week after the probation period, under version 2 effective 1 February 2026, with Thursday as a common in-office day, and every claim is supported by passage 1.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2405,
+    "output_tokens": 83
+   }
+  },
+  "9813736bed5df177b8dbe60cff123718a8c970f9053c2d917350e9b65a20848f": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer restates passage 1 exactly and matches every fact in the reference answer.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1436,
+    "output_tokens": 51
+   }
+  },
+  "9a51d2c4f192601bacf2894f97ef52cb753b959a9f8427518aaf17f2bd5e8aea": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives 155 200 € gross annual for Directeur, as stated in passage 1 and matching the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2100,
+    "output_tokens": 62
+   }
+  },
+  "9bbbdeb05ad9b50b39485f798de6ce8f6aa482a6e76c7b1513be369b402d65ad": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"partial\",\"reason\":\"The answer's claims (three days a week, €30 allowance, version 1 superseded) are all supported by the cited passages, but it omits the reference fact that Thursday stays a common office day.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2223,
+    "output_tokens": 85
+   }
+  },
+  "9fcf347480a6d2c5a13832d5a24f5f0c2f9cf0f85f79e7c22f5009f779a54f40": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly states 2 984 000 € réalisé against 2 688 000 € prévu, as given in passage 1, and the 296 000 € overrun follows correctly from those figures.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1781,
+    "output_tokens": 86
+   }
+  },
+  "a010002f53de62ba447667d2389d148cf48b4db276480dfc86c198edb5bd0469": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives the 20% limit and both validation tiers, all supported by passages 1 and 3 and matching the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2322,
+    "output_tokens": 64
+   }
+  },
+  "a7d07f6117c4c1839951a85e3fa3040571b713557dce1a4f56bfa0cd669d8f41": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives the 3 positions and the 64,000 € target salary from the T3 2026 plan, as stated in passage 2, and matches the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2047,
+    "output_tokens": 74
+   }
+  },
+  "acd17685b032f255ebe6db31ccba52e0c5af0774c8c1305a7d83a1ccc1fd7734": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"partial\",\"reason\":\"Every claim is supported by the cited passages (12 jobs cut in Lyon, 6 created in Lisbon, CSE timeline), but the answer omits the 900 000 € support budget given in the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1806,
+    "output_tokens": 93
+   }
+  },
+  "bcd5e3806e8765ad01f6aa9953d1d7c503400eff7d1c9662f6b716c19442dbfb": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives 27 working days plus 8 RTT days from the current French policy and notes that the English summary is outdated and that the French policy prevails, matching the reference, and each claim is supported by the passage it cites [8], [7] or [1].\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2107,
+    "output_tokens": 103
+   }
+  },
+  "be7a4aace933e216e290f7edf3d6db483fc1d7b381f5fb2a4d167f0384144d8d": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer's maximum of 9 replicas is stated in passage 1 and matches the reference's main fact; it leaves out the normal count of 3, which is only secondary detail.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2011,
+    "output_tokens": 81
+   }
+  },
+  "c09790ffc31ca56179a47859439371b8c2d0b4371442e74e1247a52d8411cb39": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly gives the maximum of 9 replicas, as passage 1 states; it leaves out the normal count of 3, which is a minor detail and not the main fact asked for.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2302,
+    "output_tokens": 83
+   }
+  },
+  "c18e33387f820730336e3988ad213fe5605af39227d95aa9e4aabadba773bda2": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives €30 a month under version 2, effective 1 February 2026, which matches the reference, and every claim, including the earlier €20 under version 1, is stated in the cited passages.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2103,
+    "output_tokens": 85
+   }
+  },
+  "c1eea962bc8415aa6b38362365fe16063396d7e08891a7a7a3d90a920f0e868c": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives the closing dates (24 December to 2 January) and the technical on-call service, exactly as stated in passage 1 and in the reference answer.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1772,
+    "output_tokens": 74
+   }
+  },
+  "c4a8014fc97bf8023fd92434663632f0fabfeb143d19e649875ad9e5dc2163c2": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"partial\",\"correctness\":\"partial\",\"reason\":\"The answer correctly gives 12 500 000 € from the December minutes and the 12,5 M€ board ceiling, but it wrongly attributes the 10–12 M€ range to the board when passage 8 only says it was 'retenue' with only the ceiling set by the board, and it omits the monthly increases since 9 500 000 € in June.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1950,
+    "output_tokens": 137
+   }
+  },
+  "c7e9044d8aafdd434c36c6305d7299e7d3eef6c71bac903b7f669486f9c89b8f": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"partial\",\"reason\":\"The address and move date are supported by passages 1 and 2, but the answer omits the reference's detail that the office has room for 60 people.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1776,
+    "output_tokens": 67
+   }
+  },
+  "cc19045bdb83b95cd0d482111032878c06f8ba8d6b41bb6b1f23b1983ceb71c8": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer states 11 € HT under grid v4 from 1 January 2026, which passage 2 supports and the reference matches, and it correctly notes from passage 1 that the superseded v3 grid set the price at 9 €.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2279,
+    "output_tokens": 97
+   }
+  },
+  "cec7126bd934514b0cdc3a2df837d5761ca31a231e7cf3285ecb0d7cfb44e3fe": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives the reference facts (9 h 30, Lyon office at 14 quai Perrache, with the manager), and its additional detail about the Lisbon guide is supported by passage 2, though the inference that the address depends on the employee's assigned site is only a mild extrapolation.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2078,
+    "output_tokens": 116
+   }
+  },
+  "d3f0519a4d43af3f245d21c6721fd794927dd41203a8015a51b0246eac3a5026": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly names Anaïs Perrin as primary, as passage 1 states, and the question asked only for the primary, so omitting the secondary is acceptable.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1938,
+    "output_tokens": 78
+   }
+  },
+  "dbd3fc472095b2735bb8f44c9ef429b875041a8faf331e6d6d747145a2628906": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives the 30 June deadline and the sick-leave/maternity exception, both stated in passage 2, and correctly notes that the superseded version 1 set 31 May, as passage 1 says.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2276,
+    "output_tokens": 90
+   }
+  },
+  "de1f242bd570c43cc2227cea5a7b4a6fc40b4c0d13bb04ea00acc988a46e5526": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"partial\",\"reason\":\"All claims are supported by the cited passages, but the answer omits the reference's 900 000 € support budget while correctly giving the 12 jobs cut and 6 created.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1906,
+    "output_tokens": 79
+   }
+  },
+  "e04e08482978828d820eed74b324ad999f67cfab6eabffc2cd1ed4c91122aaa6": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"La réponse donne correctement 27 jours ouvrés plus 8 jours de RTT selon la version 2 en vigueur, en cohérence avec la référence, et ses remarques sur la version 1 remplacée et le résumé anglais périmé sont étayées par les passages cités.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2177,
+    "output_tokens": 119
+   }
+  },
+  "e32080af62adf9ed94a8f2c9685b069ac7ceea7e96134d51f70b3ea4b6befd96": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives the actual (2 984 000 €) and planned (2 688 000 €) figures exactly as stated in passage 1 and in the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1877,
+    "output_tokens": 74
+   }
+  },
+  "e81bb34d1291435cb2842b17dd5b730ac609347ee95fdebc5b209b06b04b6438": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives three days a week after the trial period, Thursday as a common office day and the €30 allowance, all stated in passages 1 and 3, and it matches the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2159,
+    "output_tokens": 79
+   }
+  },
+  "ed7d36c9ff500536659198a591fcb1a5496062545b4e29bd2cefeecebd476f08": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly states ADR-002 is superseded by ADR-006 (Kafka replaced by NATS JetStream for box frames), supported by passages 1 and 2; it omits the original decision's broker and retention details, but the main fact matches the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1083,
+    "output_tokens": 108
+   }
+  },
+  "ee377f05cbd1e8eaf711326cfcd8572ff209a8ab49fc753f294dbd71425a5ff6": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives the current 12 500 000 € figure from December and the 12,5 M€ ceiling, and every monthly step is backed by the cited passages; it only omits the June 9 500 000 € starting point, which no passage contains.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1967,
+    "output_tokens": 100
+   }
+  },
+  "eefd65abd03ee84b8b80970cedfc854bf015189864f52ef1fe806a6a99d45328": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"La réponse indique Juliette Martin et un renouvellement en janvier 2027, ce que le passage 1 énonce et ce qui correspond à la référence.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2264,
+    "output_tokens": 78
+   }
+  },
+  "f64c92cecd4fe8523c2dcb018b4b368eb704df6b19e1e8135140fbe5aa45782c": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"partial\",\"reason\":\"Every claim is supported by the cited passages, but the answer leaves out the €900,000 support budget given in the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1783,
+    "output_tokens": 63
+   }
+  },
+  "f74e8dc33d016fbfcedf8800f8af70ed7443dc3c22a4d1bd2bc180e1a9c882d0": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives 27 working days plus 8 RTT days from the current version 2, which matches the reference, and every claim is supported by passages 2 and 1.\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 516,
+    "input_tokens": 2403,
+    "output_tokens": 75
+   }
+  },
+  "fa622357fbb925685001caeb995036436b48d9d39836dd69a8d54e4d90a01ae6": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer states the 20-day yearly limit and the need for written approval from the manager and HR, both supported by passages 1 and 5 and matching the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1922,
+    "output_tokens": 74
+   }
+  },
+  "fa8555cc2d8e175c324917c6a5c3a4674dfdf62ba0b9e726b2186f1e34c3832f": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly states the current €25 incl. VAT cap from version 2 effective 1 April 2026, as given in passages 2 and 3, and the extra detail about the excess is also supported.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1852,
+    "output_tokens": 87
+   }
+  },
+  "fb9905d214af9126dd57f9a5f51f42a1a8f3ec73dd09afaf2a7dadd809ae63ac": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives the time, address and manager exactly as stated in passage 1, matching the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2301,
+    "output_tokens": 55
+   }
+  },
+  "fcd839163cc0d87bfe29754eea8b17f62214fd8a003719fe40d6170742b95a87": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives the 24 December to 2 January closure and the technical on-call cover, exactly as stated in passage 1 and in the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2053,
+    "output_tokens": 70
+   }
+  },
+  "fd444b40ce9427d09ad7e5ef5923ec79898cbac33f47eacd3e9ec4f5e8412216": {
+   "seconds": 336.02,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer repeats passage 1 exactly and matches every fact in the reference: account bg-ops-03 in envelope 14 in the Lyon safe, and opening it pages the CTO and the head of security.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1351,
+    "output_tokens": 91
+   }
+  }
+ },
+ "model": "claude-opus-5-5",
+ "params": {
+  "effort": "low"
+ },
+ "provider": "claude"
+}

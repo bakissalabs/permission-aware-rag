@@ -54,6 +54,12 @@ def conn(test_database_url: str, monkeypatch: pytest.MonkeyPatch) -> Iterator[db
 
 
 @pytest.fixture
+def api_database_url(test_database_url: str, conn: db.Connection) -> str:
+    """The test database, as the API's own login role (created by the migration)."""
+    return make_conninfo(test_database_url, user=db.API_ROLE, password=db.api_password())
+
+
+@pytest.fixture
 def indexed(conn: db.Connection, source: files.Source) -> db.Connection:
     """The published corpus, indexed from scratch with the offline embedder."""
     ingest(conn, source, HashEmbedder())

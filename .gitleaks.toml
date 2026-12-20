@@ -10,3 +10,12 @@ useDefault = true
 [[allowlists]]
 description = "SHA-256 digests in the corpus manifest"
 paths = ['''^data/corpus/manifest\.json$''']
+
+# Each Ragas judgment is filed under `"key"`: a 16-hex-digit digest of what it judged, which the
+# generic API key rule reads as a key.
+[[allowlists]]
+description = "Judgment digests in the Ragas scores"
+paths = ['''^evals/judgments/ragas\.json$''']
+regexes = ['''"key": "[0-9a-f]{16}"''']
+regexTarget = "line"
+condition = "AND"

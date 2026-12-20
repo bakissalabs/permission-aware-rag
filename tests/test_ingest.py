@@ -182,6 +182,7 @@ def test_new_model_reembeds_everything_and_old_queries_are_refused(
 ) -> None:
     report = ingest(indexed, source, OtherEmbedder())
     chunks = indexed.execute("SELECT count(*) AS n FROM chunks").fetchone()
+    indexed.commit()
     assert chunks is not None
     assert report.chunks_embedded == chunks["n"]
     with pytest.raises(IndexMismatchError):

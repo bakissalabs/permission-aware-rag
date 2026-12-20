@@ -30,6 +30,8 @@ from permission_aware_rag.corpus.model import (
     User,
 )
 
+DEFAULT_DIR = Path("data/corpus")
+"""Where the published corpus lives, from the repository's root."""
 DIRECTORY = "directory.json"
 INDEX = "index.json"
 MANIFEST = "manifest.json"

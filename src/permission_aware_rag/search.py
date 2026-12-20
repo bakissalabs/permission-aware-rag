@@ -16,9 +16,11 @@ from dataclasses import dataclass, replace
 from datetime import date
 
 from permission_aware_rag import db
-from permission_aware_rag.ingest import index_model
+from permission_aware_rag.lang import language
 from permission_aware_rag.models import Embedder, Reranker
 
+TEXT_SEARCH = {"fr": "french", "en": "english"}
+"""The Postgres text search configuration for each language of the corpus."""
 RRF_K = 60
 """Reciprocal rank fusion constant: score = Σ 1 / (RRF_K + rank)."""
 
@@ -30,16 +32,18 @@ WITH dense AS (
     ORDER BY embedding <=> %(vector)s::vector, id
     LIMIT %(pool)s
 ),
+-- Any word of the question may match (OR): a question is not a list of required terms, and
+-- requiring them all matches almost nothing. Ranking puts passages with more of them first.
+-- Parsed in the question's language only, so that its stop words are dropped, not matched.
 query AS (
-    SELECT websearch_to_tsquery('french', %(text)s)
-           || websearch_to_tsquery('english', %(text)s) AS q
+    SELECT replace(plainto_tsquery(%(config)s::regconfig, %(text)s)::text, '&', '|')::tsquery AS q
 ),
 sparse AS (
     SELECT c.id, row_number() OVER (ORDER BY ts_rank_cd(c.tsv, query.q) DESC, c.id) AS rank
     FROM chunks c, query
     WHERE c.tsv @@ query.q
     ORDER BY rank
-    LIMIT %(pool)s
+    LIMIT %(sparse_pool)s
 ),
 fused AS (
     SELECT id, sum(1.0 / (60 + rank)) AS score  -- 60: RRF_K
@@ -85,22 +89,35 @@ def search(  # noqa: PLR0913 - keyword-only tuning knobs
     *,
     k: int = 8,
     pool: int = 50,
+    sparse: bool = True,
     reranker: Reranker | None = None,
 ) -> list[Hit]:
     """The `k` best passages `user_id` may read, best first.
 
-    `pool` candidates are taken from each ranking before fusion. With a reranker, the fused
-    candidates (still only readable ones) are rescored by it.
+    `pool` candidates are taken from each ranking before fusion; with `sparse` off, from the
+    vector ranking only. With a reranker, the fused candidates (still only readable ones) are
+    rescored by it.
     """
-    model = index_model(conn)
-    if model is not None and model != embedder.model:
-        raise IndexMismatchError(f"index built with {model}, query embedded with {embedder.model}")
     vector = db.vector_literal(embedder.embed_query(query))
     limit = pool if reranker else k
     with db.as_user(conn, user_id):
+        row = conn.execute("SELECT rag_index_model() AS model").fetchone()
+        model = None if row is None else row["model"]
+        if model is not None and model != embedder.model:
+            raise IndexMismatchError(
+                f"index built with {model}, query embedded with {embedder.model}"
+            )
         rows = conn.execute(
             HYBRID,
-            {"vector": vector, "model": embedder.model, "text": query, "pool": pool, "k": limit},
+            {
+                "vector": vector,
+                "model": embedder.model,
+                "text": query,
+                "config": TEXT_SEARCH[language(query)],
+                "pool": pool,
+                "sparse_pool": pool if sparse else 0,
+                "k": limit,
+            },
         ).fetchall()
     hits = [Hit(**row) for row in rows]
     if reranker and hits:
