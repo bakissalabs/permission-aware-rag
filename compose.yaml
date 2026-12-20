@@ -1,0 +1,22 @@
+name: permission-aware-rag
+
+services:
+  db:
+    # Postgres 18.7 with pgvector 1.0.0
+    image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+    environment:
+      POSTGRES_USER: rag
+      POSTGRES_PASSWORD: rag # local only, published on 127.0.0.1
+      POSTGRES_DB: rag
+    ports:
+      - "127.0.0.1:55433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rag -d rag"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+volumes:
+  pgdata:
