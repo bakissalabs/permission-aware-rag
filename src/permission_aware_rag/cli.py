@@ -14,6 +14,7 @@ from permission_aware_rag.corpus.generator import DEFAULT_SEED, GENERATOR_VERSIO
 from permission_aware_rag.llm import SPECS
 
 CORPUS_DIR = files.DEFAULT_DIR
+EVAL_DIR = Path("evals")
 
 
 def _generate(args: argparse.Namespace) -> int:
@@ -111,7 +112,14 @@ def _eval_run(args: argparse.Namespace) -> int:
     with db.connect(db.api_database_url()) as conn:
         for provider in args.provider or PROVIDERS:
             for setting in args.setting or SETTINGS:
-                path = execute(conn, Run(provider, setting), args.mode, models, reranker=models)
+                path = execute(
+                    conn,
+                    Run(provider, setting),
+                    args.mode,
+                    models,
+                    reranker=models,
+                    directory=args.dir,
+                )
                 print(f"traced {path}")
     return 0
 
@@ -125,9 +133,9 @@ def _eval_judge(args: argparse.Namespace) -> int:
         load_env_file(args.env_file)
     runs = tuple(r for r in ALL_RUNS if not args.run or r.name in args.run)
     if args.judge == "ragas":
-        print(f"scored {judge.ragas(runs)}")
+        print(f"scored {judge.ragas(runs, directory=args.dir)}")
     else:
-        verdicts = judge.claude_verdicts(judge.judged_by_claude(runs), args.mode)
+        verdicts = judge.claude_verdicts(judge.judged_by_claude(runs), args.mode, args.dir)
         print(f"judged {sum(len(v) for v in verdicts.values())} answers")
     return 0
 
@@ -135,10 +143,10 @@ def _eval_judge(args: argparse.Namespace) -> int:
 def _eval_report(args: argparse.Namespace) -> int:
     from permission_aware_rag.evals import report  # noqa: PLC0415
 
-    return report.write(check=args.check)
+    return report.write(args.dir, check=args.check)
 
 
-def main(argv: list[str] | None = None) -> int:
+def main(argv: list[str] | None = None) -> int:  # noqa: PLR0915 - one line per option
     """Entry point."""
     parser = argparse.ArgumentParser(prog="rag", description=__doc__)
     commands = parser.add_subparsers(required=True)
@@ -179,10 +187,12 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_argument("--ttl", type=int, default=auth.DEFAULT_TTL, help="seconds")
     sub.set_defaults(func=_token)
 
+    where = argparse.ArgumentParser(add_help=False)
+    where.add_argument("--dir", type=Path, default=EVAL_DIR, help="evaluation set (evals/hard)")
     evals = commands.add_parser("eval", help="quality and leakage evaluations").add_subparsers(
         required=True
     )
-    sub = evals.add_parser("run", help="answer both sets and trace every answer")
+    sub = evals.add_parser("run", parents=[where], help="answer both sets and trace every answer")
     sub.add_argument("--provider", action="append", choices=tuple(SPECS))
     sub.add_argument("--setting", action="append", choices=tuple(SETTINGS))
     sub.add_argument(
@@ -192,14 +202,14 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_argument("--env-file", type=Path, help="read ANTHROPIC_API_KEY from this file")
     sub.set_defaults(func=_eval_run)
 
-    sub = evals.add_parser("judge", help="score traced answers")
+    sub = evals.add_parser("judge", parents=[where], help="score traced answers")
     sub.add_argument("--judge", choices=("ragas", "claude"), required=True)
     sub.add_argument("--run", action="append", help="e.g. local-hybrid; all by default")
     sub.add_argument("--mode", choices=("replay", "record"), default="replay")
     sub.add_argument("--env-file", type=Path, help="read ANTHROPIC_API_KEY from this file")
     sub.set_defaults(func=_eval_judge)
 
-    sub = evals.add_parser("report", help="write evals/REPORT.md from the traces")
+    sub = evals.add_parser("report", parents=[where], help="write REPORT.md from the traces")
     sub.add_argument("--check", action="store_true", help="fail on a leak or a stale report")
     sub.set_defaults(func=_eval_report)
 

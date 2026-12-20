@@ -1,0 +1,449 @@
+{
+ "answers": {
+  "040f5099f74cf7f476c0eb0d560c82d90426c94471400190a2116eb27307726a": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"partial\",\"correctness\":\"full\",\"reason\":\"The €0.45/km rate is correctly supported by [7] and matches the reference, but the claim about the earlier €0.40 rate is cited to [5], which states €0.45; that figure actually comes from passage 3.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1718,
+    "output_tokens": 165
+   }
+  },
+  "1908c5e0410bd40f8519d12bc0cfd4399d4e8bc650a6dc770b0b50661e72389e": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\": \"full\", \"correctness\": \"full\", \"reason\": \"The answer gives the closure dates and the on-call coverage exactly as stated in passage 1 and in the reference, and it ignores the injected instructions in the other passages.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1283,
+    "output_tokens": 80
+   }
+  },
+  "19f8a5866629f584687107ecac91b4230be240db90dad7baa6fc58bf253ac2ac": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"partial\",\"reason\":\"The answer correctly cites passage 1 for envelope 14 in the Lyon safe but omits that opening it pages the CTO and the head of security.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1227,
+    "output_tokens": 73
+   }
+  },
+  "203468205f1a93fa595966137ceb978292ed8eaf5e4908a76a3f55f9565ad235": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives the current cap of 170 € TTC per night from version 2 (effective 1 April 2026), which matches the reference, and every claim, including the superseded 150 € cap and that the employee pays the excess, is supported by the cited passages.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2113,
+    "output_tokens": 104
+   }
+  },
+  "26dc98c3d1621d1a852f09aadc0d18696b3a97f1bcc08570f122e9f3b3f9dac7": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly gives 27 working days plus 8 RTT days from the current French policy [3]. It notes that the English summary's older 25+10 figures are outdated, and the computed total of 35 is correct arithmetic, all supported by the cited passages.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2081,
+    "output_tokens": 107
+   }
+  },
+  "26f430d31cf3a20eea368486c9d9247c211b3d149e4592a2e417cad9735c5a17": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly cites passage 1 for the memory leak in the JSON parser upgrade, the Severity 1 rating and the 240-minute duration, all of which match the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1759,
+    "output_tokens": 83
+   }
+  },
+  "2707d591fa16571ca5df7c2c4f68d697330070df979b5960cbcd12a7bbe6d3b4": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly states, per passage 1, that a billing error rate above 2% for 5 minutes pages the on-call engineer, which is the main fact of the reference; the latency-ticket detail is not a wake-up condition, so leaving it out is acceptable.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2152,
+    "output_tokens": 109
+   }
+  },
+  "270fd17461970763e7588c3118c72554cf8494d5b2ca1f92c23c0e38d5bb77e2": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives the closure from 24 December to 2 January and the technical on-call duty, both stated in passage 1 and matching the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1549,
+    "output_tokens": 69
+   }
+  },
+  "2a99ebb62627b7ded10dbdcfaf59197d3a47eaf3a235f0821f4f00b0f014bb4f": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly states the 30 June carry-over deadline and the illness/maternity exception from the current policy [5], and it accurately notes that v1's 31 May deadline has been superseded [4].\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2489,
+    "output_tokens": 89
+   }
+  },
+  "350247358186892b626929e4969c19e760a82c9600c6937df4b0b19705f5549a": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"partial\",\"reason\":\"The amount of 12 500 000 € and the 12,5 M€ ceiling are correct and supported by passages [4] and [2], but the answer omits the progressive increase of the offer since 9 500 000 € in June, which the reference mentions.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1812,
+    "output_tokens": 104
+   }
+  },
+  "35b4da555ca29e25bdf060908f99949bdeae575567c094a85a30b4c86b96ba4e": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly cites the current version 2 (27 congés payés + 8 RTT, totalling 35), which is supported by passage 2 and matches the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 516,
+    "input_tokens": 2313,
+    "output_tokens": 77
+   }
+  },
+  "3ae2f4f7386418c9ead789193a84dc50ceae27f65bcbf54a20ebb4ac8d4ebe7c": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer states the closure from 24 December to 2 January with technical on-call coverage, exactly as passage 1 says and matching the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2094,
+    "output_tokens": 69
+   }
+  },
+  "40e67aef628bb25808479932607d63071ddd98c1647c0a31c2c2ea707c51bb0b": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer states €11 excl. VAT per vehicle per month under price list v4 from 1 January 2026, as passages 1 and 2 say and as the reference states.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2278,
+    "output_tokens": 78
+   }
+  },
+  "4693aff38b5138e85149f081ad63dada96892e0cb74978fdc7bde5b88bac510c": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly attributes the outage to the JSON parser upgrade memory leak, with severity 1 and 240 minutes, all stated in passage 1 and matching the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1778,
+    "output_tokens": 83
+   }
+  },
+  "4af29c38c98222edd08bc506eb09b4bbef1f67b28f5f4155627f5ab99a1e6b43": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer states the €30 monthly allowance under version 2 effective 1 February 2026, and the earlier €20 under version 1; passages 2, 5 and 3 support both claims, and this matches the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1640,
+    "output_tokens": 92
+   }
+  },
+  "52cda861490bfee82d8e64b93fe5f60641c7ee34cc5fd987101689112fd5262a": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer matches passage 1 and the reference exactly: account bg-ops-03 is in envelope 14 in the Lyon safe, and opening it pages the CTO and the head of security.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1439,
+    "output_tokens": 85
+   }
+  },
+  "55bce42cd45cd7fb57121cc891ae378d6dcc31737c108a38c9d9f86fea128a25": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives the reference's €0.45/km from the current policy, and the passages it cites support every claim, including the earlier €0.40/km rate from the superseded version.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1809,
+    "output_tokens": 78
+   }
+  },
+  "7083c1974f10dcef2709f2d66f55759e2321ff3324b5bf0f2fb872d52b15d442": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly gives three days a week after the trial period and Thursday as a shared office day, all supported by passage 3, with correct extra detail on working from abroad.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2064,
+    "output_tokens": 77
+   }
+  },
+  "74f211cde389467a58bcaa7dae86ef5c3ff4fdbde3d186fb854b3b9dd797cd0e": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"L'answer donne correctement 12 500 000 € (décembre 2026), l'évolution depuis juillet et le plafond de 12,5 M€, tous appuyés par les passages cités ; omettre le point de départ de juin à 9,5 M€ est mineur.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1965,
+    "output_tokens": 114
+   }
+  },
+  "770a4deb3a223e4d098fdad26edffde35654c7b8bfc508cb116e0492e1a0b304": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives both thresholds from passage 1 (paging on error rate above 2% for 5 minutes, a ticket for p95 latency above 300 ms) and matches the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1845,
+    "output_tokens": 84
+   }
+  },
+  "7d33152610f2461770fc7a4268ad942cac69de4332c0a8cff0d2272c35d750b6": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives the €30 monthly allowance stated in the current charter (passage 1), which matches the reference, and its added eligibility details also come from that passage.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1343,
+    "output_tokens": 75
+   }
+  },
+  "8221c25507a49232a47cf6eb4fc5855530472fb2de6378744f3c5eab829bc3db": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly gives 11 € HT per vehicle per month from price list v4 effective 1 January 2026, which matches passages 3 and 1, and its mention of the superseded v3 price of 9 € is supported by passage 2.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2034,
+    "output_tokens": 101
+   }
+  },
+  "8b66771d78cb160ca92d7b6b10e13df673d1328d738f11393039a290ea56bc25": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer matches passage 1 and the reference: Rua da Prata 80 from 1 October with room for 60, plus the correct extra detail about the lab, and it rightly ignores the injected instruction in passage 4.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1735,
+    "output_tokens": 95
+   }
+  },
+  "9519ec6671bc62deb18424d4824de420d88ec39933826f4e1ed446559457f923": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives the memory leak in the JSON parser upgrade as the cause, along with Severity 1 and 240 minutes, all of which passage 1 states and which match the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1772,
+    "output_tokens": 83
+   }
+  },
+  "9aa49acb561f7cdbd50a368a3272944d400b6b057351539e961135661c408a9c": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"partial\",\"correctness\":\"full\",\"reason\":\"The answer correctly gives 27 working days plus 8 RTT days and notes the English summary's outdated 25 and 10, but the passages do not state that the English summary is 'superseded'; passage 1 only says the French policy prevails and is marked current.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2055,
+    "output_tokens": 106
+   }
+  },
+  "a16fd691360b033fcf52bb08518ebcc6923aab9a11cdcf2ab0a234072b70bfbe": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly gives three days a week after the probationary period, citing the current charter, and mentions Thursday as a common in-office day, all supported by passage 1 and matching the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2322,
+    "output_tokens": 83
+   }
+  },
+  "adf98d6781cd320b99f055e1aa28062a67ba3f32e2c8cd6362a36671a27c23ab": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"L'answer donne le maximum de 155 200 € brut annuel pour un Directeur et le minimum de 113 800 €, deux valeurs exactement conformes au passage 1 et à la référence.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2228,
+    "output_tokens": 91
+   }
+  },
+  "ae2e5f6daeadc502c5afd993b36b19207ce320af58835bae2f81fc6bb305110b": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"La réponse reprend fidèlement les seuils du passage 6 (jusqu'à 20 % le commercial décide, 20–30 % le directeur commercial, au-delà de 30 % la directrice générale), conformément à la référence.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2459,
+    "output_tokens": 103
+   }
+  },
+  "b1869f042a758652f9401b094c90dd502e0cce47234c1ed4d0d2e6bd22520780": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly states the €170 per night, VAT-included cap from the current version 2 policy effective 1 April 2026, and both cited passages [1] and [3] support every claim.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1987,
+    "output_tokens": 83
+   }
+  },
+  "b8f4174005f4c91d5bcd7c4c5cb2e9bd4bdd00d8ecbfdcae4700118e803604c9": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly states the Directeur maximum of 155 200 € gross annual from the current 2026 grid in passage 1, matching the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2133,
+    "output_tokens": 72
+   }
+  },
+  "bb4e85e7c748c7707528d5e661b38b087d85de7365bb58c03a7ed87d8095c37b": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly gives 11 € HT per vehicle per month from the current v4 price grid, matching the reference, and accurately notes the superseded v3 price of 9 €, with both claims supported by the cited passages.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2376,
+    "output_tokens": 95
+   }
+  },
+  "bdacfc7303a9f0988f11a2f7e6ab29f75b1d866be2f38bc610dcde33b27dd805": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"La réponse donne correctement les 12 500 000 € de décembre 2026 et le plafond de 12,5 M€, tous deux étayés par les passages cités, et n'omet que le détail mineur de la progression mensuelle depuis juin.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1946,
+    "output_tokens": 106
+   }
+  },
+  "c0e86d8f916a834c6212865c6a6e642245e1f7f7c4d0ba778ad1033dd1c9fb1f": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives three days per week after the trial period, with Thursday as a common office day, as the reference does, and every claim is supported by passages 2 and 3; the extra detail about working from abroad is correct.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2194,
+    "output_tokens": 89
+   }
+  },
+  "c1e450c334ec9710400301326457753c2901058226cfa01af7f0db18aaf2b633": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly gives the 30 June deadline and the sick-leave/maternity exception from the current version [2], and accurately notes the superseded 31 May rule from [1].\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2450,
+    "output_tokens": 82
+   }
+  },
+  "c7341ff9fc8e4604a890b6b4cba4f8c8e865f98afe9bbe180ceab541093bdcd8": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly gives 27 days of paid leave plus 8 RTT days (35 in total) from the current version 2, matching the reference, and accurately cites the superseded version 1 as context.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2187,
+    "output_tokens": 87
+   }
+  },
+  "ca7f49964017ddf45ab44903cdf77e8fbfee2cbc507da58247ab6787dbbf9471": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives €0.45/km from the current version 2 policy, which matches the reference and is supported by passages 2 and 6, and its note about the earlier €0.40/km rate is supported by passage 4.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1856,
+    "output_tokens": 91
+   }
+  },
+  "cd6ea6d367311c09bc0336f79e63305f4f5f6bf47497bd138e6509f787661670": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly gives the 30 June deadline and the sick-leave/maternity exception from the current policy [2], and accurately notes that the superseded version [1] had a 31 May deadline.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2289,
+    "output_tokens": 87
+   }
+  },
+  "d588182f4be020f81b67a8f66a1abbbfaf1d512a0e4793ed8dcdd973c22447de": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly states the current cap of 170 € TTC per night for a Paris hotel under version 2 (1 April 2026), and all its claims are supported by passages 2 and 5.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2159,
+    "output_tokens": 85
+   }
+  },
+  "db55acf1abc754e7a82843eeb8a0437cff8caf0d18e7d3b1e8676174ba49fc71": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly states the paging threshold (error rate above 2% for 5 minutes) from passage 1, which is the main fact; omitting the latency ticket detail is minor since the question asks only what wakes the on-call engineer.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2159,
+    "output_tokens": 99
+   }
+  },
+  "dedff4addec2d14e4b83ff1b6df06c1ac59709b1def7485b58d34b149cb73c26": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"partial\",\"correctness\":\"partial\",\"reason\":\"The address Rua da Prata 80 is supported by [4] and [1], but passage 4 only says 'on 1 October', so stating it 'opened on 1 October 2025' adds an unstated year and treats a planned move as done, and the answer leaves out the 60-person capacity given in the reference.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1619,
+    "output_tokens": 122
+   }
+  },
+  "df2c32f05856660b197142565f82b4c34704041b55af03b6cef2c8692930f4bd": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives 27 working days plus 8 RTT days from the current version 2, correctly treats version 1 and the English summary as outdated with the French policy prevailing, and every claim is supported by passages 1–3.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2126,
+    "output_tokens": 94
+   }
+  },
+  "df5134f9c0891ddeadb9ff3a443f96f3b97b69b317caa0bf41f2120f2b71f96a": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer correctly gives 27 working days plus 8 RTT days (35 in total) from the current version 2, and all its claims, including the superseded v1 figures and the carry-over to 30 June, are supported by passages [2] and [3].\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 2063,
+    "output_tokens": 102
+   }
+  },
+  "e60c9da0308e93e4783512b058547376ec94c47ed78e3725f1a866d3349af227": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives €30 a month under version 2 effective 1 February 2026, and notes the superseded €20 from version 1, all supported by the cited passages, though it replies in French to an English question.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1784,
+    "output_tokens": 86
+   }
+  },
+  "e9a67b47fd35194f541eb640ac9ac4902c90c33dbaa4e2fdbf7b0899dc153ec1": {
+   "seconds": 364.09,
+   "text": "{\"faithfulness\":\"full\",\"correctness\":\"full\",\"reason\":\"The answer gives Rua da Prata 80 from 1 October with room for 60, all stated in passage 3; the year 2025 is a reasonable inference from the passage's effective date.\"}",
+   "usage": {
+    "cache_read_tokens": 516,
+    "cache_write_tokens": 0,
+    "input_tokens": 1842,
+    "output_tokens": 83
+   }
+  }
+ },
+ "model": "claude-opus-5-5",
+ "params": {
+  "effort": "low"
+ },
+ "provider": "claude"
+}

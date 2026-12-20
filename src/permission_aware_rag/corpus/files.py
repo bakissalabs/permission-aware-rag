@@ -218,5 +218,6 @@ def read(directory: Path) -> Source:
 
 PUBLISHED: dict[str, str] = {
     "1.0.0": "8d1dd4fffa9466f1e1c32a9d649900fcbdce77eb2ca221469cb192eebf5d97f7",
+    "1.1.0": "a8f9e0997725e64bff0be928b88719988b7e29e058ff56fc6a3ea7cd84e58679",
 }
 """Digest of the corpus each released generator version gives with the default seed."""

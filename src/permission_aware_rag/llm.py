@@ -384,7 +384,8 @@ class Price:
 PRICES: dict[str, Price] = {
     # The local model runs on the machine: no bill, only electricity.
     "qwen4": Price(0, 0),
-    # platform.claude.com, December 2026: cache writes at 1.25x the input price.
+    # platform.claude.com, December 2026: US$ per million tokens; cache reads cost 0.05x the input
+    # price, cache writes 1.25x.
     "claude-opus-5-5": Price(4.0, 20.0, cache_read=0.20, cache_write=5.0),
 }
 BATCH_DISCOUNT = 0.5

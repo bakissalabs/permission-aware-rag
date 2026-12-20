@@ -1,9 +1,9 @@
 {
-  "documents": 379,
+  "documents": 385,
   "generator": "permission-aware-rag",
   "seed": 3131,
   "sha256": {
-    "directory.json": "e30d09b58b68d9e35dea49cf1f00270be62ae805e12fa049942ac731793b8ef5",
+    "directory.json": "db4027a871d24ecc1c557b63057f258843dfd5823f4550cc1787965c721c75d8",
     "documents/eng-adr-001.md": "4bdde82ab50218d7b9481fbd1b5b3465a6dc107914b40d90ff3b02840d126509",
     "documents/eng-adr-002.md": "b36bec6b69a6851e6669f645e2a78c2b15c57738dca5332bcf67d6426ab427e6",
     "documents/eng-adr-003.md": "b02bf6fc11ed358838b4652dbb4ce640619600509fbfbf579b362fdd371fadbf",
@@ -377,14 +377,20 @@
     "documents/sec-procedure-006.md": "51806ed14b6eb51a3d11d316c5a3f8c07a0d60116ad94bc4487f5882f6aebab8",
     "documents/sec-procedure-007.md": "4e4f929cc273a8bc5e8f1eac2ce9513356e244104d4da31e0138ea6d61036238",
     "documents/sec-procedure-008.md": "3db11528ef07dc8a9868e8454e61d78fc806ca2e345487130747d44810f2cb6f",
+    "documents/wiki-badges.md": "5f87b574cbbaa182ef3c57e87d776b8870caae70098731ca7bf9047c043368b8",
+    "documents/wiki-bike-shed.md": "91c77c06a6bff298058c738f2389da7ca4b99d86338dd95cab997bb978cb30f0",
     "documents/wiki-canteen.md": "d6e39b95a1af8bb952443887a594eb73eb424ba726414e321d65a242bce8b833",
+    "documents/wiki-coffee.md": "7e35a3a60db6e72c6a9640af10962fc04d0649cabf4c9eef46626698c93d6c16",
     "documents/wiki-guest-wifi.md": "fa54bd983fcf03d93982d20b24ba8279f117eb5f1a24685faf42446018233cc2",
     "documents/wiki-it-faq.md": "1ff3c0b105202f12f03135d899bdc2d9993a64debaf73368da7da5764b53d1b6",
+    "documents/wiki-lisbon-lunch.md": "687d129791a8c59191cb5ba4ca446e6a7bce78f1b3147d45383529632ffb3256",
     "documents/wiki-parking.md": "129ac6f8d0a00e216aabfa05d935dbdd5393784c8cd12d049a984aa737711225",
     "documents/wiki-plants.md": "9b9b53497e123dcbac1bdb6afb95c9b9612e98eb5c9ffb6201b22d3aac521e47",
+    "documents/wiki-recycling.md": "19013ebb57e12f6233b54cb579c466a9b35108bcf0601f2d18a209f86bb37864",
     "documents/wiki-travel.md": "646b06730eccaf574d0939d41a88cdc86fada308e046a200071521424c3315de",
-    "index.json": "2c2cbd144cb2e6352f5b5cb928737ebd95e363548772e202cc42924e5b05d42c"
+    "documents/wiki-visitors.md": "e387f827f7a94b45299249dd2fba4686dddba684f670512373d6534a605990fb",
+    "index.json": "45b4fc803d1241a7056b04ae4cbedaddd4db8c6255c3690689f56c97ecfcae3a"
   },
   "users": 61,
-  "version": "1.0.0"
+  "version": "1.1.0"
 }
