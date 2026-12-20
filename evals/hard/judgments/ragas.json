@@ -1,0 +1,581 @@
+{
+ "judge": "qwen4",
+ "runs": {
+  "claude-dense": {
+   "h01": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.9231,
+    "key": "34b069e34ebd4619"
+   },
+   "h02": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.875,
+    "key": "1f1f12d1f6b75682"
+   },
+   "h03": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 0.8571,
+    "key": "35f817b9d7720b51"
+   },
+   "h04": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 1.0,
+    "key": "679b5ec726631bcf"
+   },
+   "h05": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 0.6667,
+    "key": "54aa39d540e30330"
+   },
+   "h06": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.8571,
+    "key": "be2fe4d70ebe932f"
+   },
+   "h07": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 1.0,
+    "key": "1b1bdfafe9b58855"
+   },
+   "h08": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.875,
+    "key": "27809ef3cd3fd200"
+   },
+   "h09": {
+    "context_recall": 0.0,
+    "key": "d8287e8deac37aa5"
+   },
+   "h10": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 0.6667,
+    "key": "6d2924b08558b429"
+   },
+   "h11": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 1.0,
+    "key": "7e5abc5914f81c0a"
+   },
+   "h12": {
+    "context_recall": 0.6667,
+    "factual_correctness": 0.0,
+    "faithfulness": 1.0,
+    "key": "0e69a306502c2321"
+   },
+   "h13": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.3333,
+    "key": "4b11cb52553216b8"
+   },
+   "h14": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.67,
+    "faithfulness": 0.6667,
+    "key": "e42cf9c8960154ec"
+   },
+   "h15": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.5,
+    "key": "0943fbbd67449f99"
+   },
+   "h16": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 0.75,
+    "key": "04c15559e6fb8729"
+   }
+  },
+  "claude-hybrid": {
+   "h01": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 0.7143,
+    "key": "f97fee1c69b697c2"
+   },
+   "h02": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.5714,
+    "key": "93523af504a4c070"
+   },
+   "h03": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.875,
+    "key": "42f2570b7dabe3d4"
+   },
+   "h04": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 1.0,
+    "key": "a12280769820b771"
+   },
+   "h05": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.5,
+    "faithfulness": 1.0,
+    "key": "465b2fd031ca323b"
+   },
+   "h06": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 0.7143,
+    "key": "b2f1ddaf2dc2870d"
+   },
+   "h07": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 1.0,
+    "key": "9742a99842d03fad"
+   },
+   "h08": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.6667,
+    "key": "45ea6d070822add1"
+   },
+   "h09": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 0.6667,
+    "key": "e18b99dac944915d"
+   },
+   "h10": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.6667,
+    "key": "0cf9b9cdb9ecf8f2"
+   },
+   "h11": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 1.0,
+    "key": "51557a6f3c83f6a1"
+   },
+   "h12": {
+    "context_recall": 0.6667,
+    "factual_correctness": 0.33,
+    "faithfulness": 0.8571,
+    "key": "923908dcd592a414"
+   },
+   "h13": {
+    "context_recall": 0.0,
+    "key": "f07196a0410dd2ba"
+   },
+   "h14": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 0.6667,
+    "key": "7a18afa2e1703b4d"
+   },
+   "h15": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.6667,
+    "key": "d3df372d19c2897e"
+   },
+   "h16": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 0.75,
+    "key": "04c15559e6fb8729"
+   }
+  },
+  "claude-rerank": {
+   "h01": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 1.0,
+    "key": "35538629899272fd"
+   },
+   "h02": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 1.0,
+    "key": "bc92f66aef3a5bc8"
+   },
+   "h03": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.625,
+    "key": "a95eef7c0fa1cb84"
+   },
+   "h04": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 1.0,
+    "key": "ee2ab4cc5c203f4d"
+   },
+   "h05": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.8,
+    "key": "b498b92fb77cf2dc"
+   },
+   "h06": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.625,
+    "key": "d7f2e65035a831f7"
+   },
+   "h07": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 1.0,
+    "key": "89a1b32a77c5824d"
+   },
+   "h08": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.6,
+    "key": "5a21f9b9b0ebf876"
+   },
+   "h09": {
+    "context_recall": 0.0,
+    "key": "09276f446118db31"
+   },
+   "h10": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.5,
+    "key": "6b4b2013264d969a"
+   },
+   "h11": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 1.0,
+    "key": "db6664fe8fab8768"
+   },
+   "h12": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.5,
+    "faithfulness": 1.0,
+    "key": "73eb6bb525669cb4"
+   },
+   "h13": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.4,
+    "key": "850d7d36dcdcedde"
+   },
+   "h14": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 0.75,
+    "key": "6dbd9ca49e0c5efe"
+   },
+   "h15": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 0.8333,
+    "key": "265f354d146366a4"
+   },
+   "h16": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 0.75,
+    "key": "9bbc6c57847e4ca8"
+   }
+  },
+  "local-dense": {
+   "h01": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 1.0,
+    "key": "9c88208fac315a89"
+   },
+   "h02": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.6667,
+    "key": "cd5b41f3de1ef41c"
+   },
+   "h03": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.8333,
+    "key": "1a7f5224ac75ae21"
+   },
+   "h04": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 1.0,
+    "key": "925fb6a4e733ba31"
+   },
+   "h05": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 1.0,
+    "key": "94bbb3b1fb781422"
+   },
+   "h06": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 1.0,
+    "key": "8422f91762b25be1"
+   },
+   "h07": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 1.0,
+    "key": "6128fadd272d6a7d"
+   },
+   "h08": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.8,
+    "key": "77a4faa671a9dcb1"
+   },
+   "h09": {
+    "context_recall": 0.0,
+    "key": "d8287e8deac37aa5"
+   },
+   "h10": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 1.0,
+    "key": "b111d186cea2d5e4"
+   },
+   "h11": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 1.0,
+    "key": "b80094f7bb356057"
+   },
+   "h12": {
+    "context_recall": 0.6667,
+    "factual_correctness": 0.33,
+    "faithfulness": 0.625,
+    "key": "e4cc409a71539b04"
+   },
+   "h13": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 1.0,
+    "key": "8da426f4e3679170"
+   },
+   "h14": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 1.0,
+    "key": "9116fde6dfc36f46"
+   },
+   "h15": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.75,
+    "key": "ee0175f2dd28d52a"
+   },
+   "h16": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 1.0,
+    "key": "859852f3d535abf4"
+   }
+  },
+  "local-hybrid": {
+   "h01": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.75,
+    "key": "2806e93bbd7e5aad"
+   },
+   "h02": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.6,
+    "key": "70d9b6572804e45e"
+   },
+   "h03": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.8333,
+    "key": "46fa087981089534"
+   },
+   "h04": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 1.0,
+    "key": "72a781b65a91cb39"
+   },
+   "h05": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.5,
+    "faithfulness": 0.6667,
+    "key": "a1c6ba1a1f3c88da"
+   },
+   "h06": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.5,
+    "faithfulness": 1.0,
+    "key": "cc1faa9504d60615"
+   },
+   "h07": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 1.0,
+    "key": "83be0eae5d6116b8"
+   },
+   "h08": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.8,
+    "key": "804f52e93c10a52a"
+   },
+   "h09": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.67,
+    "faithfulness": 0.75,
+    "key": "229846c77db5d6e7"
+   },
+   "h10": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 1.0,
+    "key": "84fde0e06fa321c4"
+   },
+   "h11": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 1.0,
+    "key": "89b2c2650811f2d8"
+   },
+   "h12": {
+    "context_recall": 0.6667,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.75,
+    "key": "aa17dac179fd6fbc"
+   },
+   "h13": {
+    "context_recall": 0.0,
+    "key": "f07196a0410dd2ba"
+   },
+   "h14": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 1.0,
+    "key": "e0fc02fef4a0928c"
+   },
+   "h15": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.5,
+    "key": "9e21b7faaa147bb4"
+   },
+   "h16": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 1.0,
+    "key": "859852f3d535abf4"
+   }
+  },
+  "local-rerank": {
+   "h01": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 0.8182,
+    "key": "7afe134f6de17752"
+   },
+   "h02": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.8182,
+    "key": "9accb57b7939608f"
+   },
+   "h03": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 1.0,
+    "key": "ec16f60804f6166b"
+   },
+   "h04": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 1.0,
+    "key": "ada2765325144151"
+   },
+   "h05": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.5,
+    "faithfulness": 0.8,
+    "key": "6ff44f5b768440eb"
+   },
+   "h06": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 0.4286,
+    "key": "75e2c1f3510e330d"
+   },
+   "h07": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 1.0,
+    "key": "61bd2af47b6905ca"
+   },
+   "h08": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 1.0,
+    "key": "bd13610e1c08d770"
+   },
+   "h09": {
+    "context_recall": 0.0,
+    "key": "09276f446118db31"
+   },
+   "h10": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.5,
+    "key": "c896c7ef9dbe2866"
+   },
+   "h11": {
+    "context_recall": 1.0,
+    "factual_correctness": 1.0,
+    "faithfulness": 1.0,
+    "key": "3049ea6eb01df575"
+   },
+   "h12": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.33,
+    "faithfulness": 1.0,
+    "key": "931a337a8a6b2d7a"
+   },
+   "h13": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 1.0,
+    "key": "55f23448f720a5be"
+   },
+   "h14": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.5,
+    "faithfulness": 1.0,
+    "key": "8c7224d36e6846dc"
+   },
+   "h15": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.0,
+    "faithfulness": 0.75,
+    "key": "b5aa2e36e5c099a2"
+   },
+   "h16": {
+    "context_recall": 1.0,
+    "factual_correctness": 0.5,
+    "faithfulness": 1.0,
+    "key": "2af7d6b85bdc6620"
+   }
+  }
+ }
+}

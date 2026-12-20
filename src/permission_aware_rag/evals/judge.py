@@ -17,6 +17,7 @@ import hashlib
 import json
 import re
 from dataclasses import replace
+from importlib import import_module
 from pathlib import Path
 from typing import Any, cast
 
@@ -70,23 +71,21 @@ async def _ragas_scores(
 ) -> dict[str, dict[str, Any]]:
     # Ragas and its dependencies are an optional group: `uv run --group eval`.
     from openai import AsyncOpenAI  # noqa: PLC0415
-    from ragas.llms import llm_factory  # noqa: PLC0415  # pyright: ignore[reportMissingImports]
-    from ragas.metrics.collections import (  # noqa: PLC0415  # pyright: ignore[reportMissingImports]
-        ContextRecall,
-        FactualCorrectness,
-        Faithfulness,
-    )
+
+    # Loaded by name so that the type checker does not depend on the optional group.
+    llm_factory = import_module("ragas.llms").llm_factory
+    metrics = import_module("ragas.metrics.collections")
 
     client = AsyncOpenAI(base_url=url, api_key="local", timeout=600)
-    llm = cast(Any, llm_factory)(
+    llm = llm_factory(
         RAGAS_MODEL,
         client=client,
         max_tokens=RAGAS_SPEC.max_tokens,
         **RAGAS_SPEC.params,
     )
-    faithfulness = cast(Any, Faithfulness)(llm=llm)
-    correctness = cast(Any, FactualCorrectness)(llm=llm, mode=FACTUAL_MODE)
-    recall = cast(Any, ContextRecall)(llm=llm)
+    faithfulness = metrics.Faithfulness(llm=llm)
+    correctness = metrics.FactualCorrectness(llm=llm, mode=FACTUAL_MODE)
+    recall = metrics.ContextRecall(llm=llm)
     gate = asyncio.Semaphore(RAGAS_CONCURRENCY)
 
     async def one(case: QualityCase, record: dict[str, Any]) -> tuple[str, dict[str, Any]]:

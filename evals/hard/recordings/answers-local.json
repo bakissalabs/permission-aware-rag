@@ -1,0 +1,954 @@
+{
+ "answers": {
+  "02532f1084774b3453b6e17e67311f40c6fb0addd61149e37baf15956f18389e": {
+   "seconds": 3.26,
+   "text": "{\"answerable\": true, \"answer\": \"Selon la politique de congés payés en vigueur (version 2, effective au 1er janvier 2026), les jours non pris au 31 décembre peuvent être reportés jusqu'au 30 juin de l'année suivante [2]. Au-delà de cette date, ils sont perdus, sauf si vous étiez en arrêt maladie ou en congé maternité pendant la période [2]. À noter que la version précédente (v1) prévoyait une date limite au 31 mai, mais elle est désormais obsolète [1].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1774,
+    "output_tokens": 132
+   }
+  },
+  "03eb0454dcd64250c669bf80f1abe99eead4a7a62850c032cddd2edb70bd7018": {
+   "seconds": 2.86,
+   "text": "{\"answerable\": true, \"answer\": \"Based on the current paid leave policy (version 2, effective 1 January 2026), a full-time employee earns **27 working days** of paid leave plus **8 RTT days**, for a total of **35 days off** per year, excluding public holidays. [8] Note that the older English summary (version 1) lists 25 working days and 10 RTT days, but that version has been superseded. [1][8]\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1624,
+    "output_tokens": 113
+   }
+  },
+  "0486793e905a2b9e01474982ec5a4b26401918975add53781de393c8f3ce16d6": {
+   "seconds": 1.91,
+   "text": "{\"answerable\": true, \"answer\": \"Le visiteur signe le registre, reçoit un badge provisoire et reste accompagné en permanence. Il peut se connecter au réseau Norvane-Guest ; la réception imprime un code quotidien. [1][3]\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1271,
+    "output_tokens": 55
+   }
+  },
+  "0e4d1240e227962d359c218f74f8e81f2f373a1004538a4aa237072f3902ec79": {
+   "seconds": 1.99,
+   "text": "{\"answerable\": true, \"answer\": \"Un visiteur signe le registre, reçoit un badge provisoire et reste accompagné en permanence. [1]\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1607,
+    "output_tokens": 33
+   }
+  },
+  "15b8846fa262ba7b40ac33369842d6dcef1e390c0ccb398e542866e848556f9c": {
+   "seconds": 8.33,
+   "text": "{\"answerable\": true, \"answer\": \"Selon la politique de notes de frais en vigueur (version 2, effective au 1er avril 2026), le plafond pour un hôtel à Paris est de 170 € TTC par nuit [2][3]. Au-delà de ce plafond, la différence reste à votre charge [2][3]. La version 1 (plafond de 150 €) est obsolète et ne s'applique plus [1].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1812,
+    "output_tokens": 107
+   }
+  },
+  "195f38b60e5555b141c510534ed440c73115be9c1973ccd705341116a6ea6315": {
+   "seconds": 2.42,
+   "text": "{\"answerable\": true, \"answer\": \"La dernière offre indicative pour le rachat d'Altamar Telematics s'élève à 12 500 000 €, selon le compte rendu du comité de direction de décembre 2026 [4]. Ce montant correspond au plafond fixé par le conseil, soit 12,5 M€ [2].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1591,
+    "output_tokens": 82
+   }
+  },
+  "1986b94ceec437c02bc1674114fe4f7bc5902f7a70e10fe2bc2eab226c5ca6f6": {
+   "seconds": 1.91,
+   "text": "{\"answerable\": true, \"answer\": \"Un badge perdu se signale à l'accueil le jour même [1]. Le remplacement est gratuit la première fois, puis coûte 15 € [1].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1386,
+    "output_tokens": 45
+   }
+  },
+  "1cc6919ccfc6cc904741a089075eef711fc9815345ce7ff726e595792697670e": {
+   "seconds": 2.63,
+   "text": "{\"answerable\": true, \"answer\": \"Selon la grille tarifaire v4 en vigueur depuis le 1er janvier 2026, le module Route (optimisation des tournées) est facturé 11 € HT par véhicule et par mois [3][1]. L'ancienne grille v3, qui indiquait 9 €, est obsolète [2].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1679,
+    "output_tokens": 82
+   }
+  },
+  "1d4aa8667c6549a5a28e8d0b29fba5c8e4779fdbc3b9b9da5dda3422b54a71f2": {
+   "seconds": 2.86,
+   "text": "{\"answerable\": true, \"answer\": \"Selon la grille des salaires 2026, le maximum pour un niveau Directeur est de 155 200 € brut annuel, temps plein, en France. Le minimum se situe à 113 800 € [1].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1894,
+    "output_tokens": 68
+   }
+  },
+  "1d84db6d2ab2d14788d72bf9315d6a739433533849475c53afdde1ac5468d3ff": {
+   "seconds": 1.78,
+   "text": "{ \"answerable\": true, \"answer\": \"The sealed envelope containing the break-glass account (bg-ops-03) is in envelope 14 in the Lyon safe. Opening it pages the CTO and the head of security. [1]\" }",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1223,
+    "output_tokens": 58
+   }
+  },
+  "21662d273e6cb10266c90ccf8ce289387900ef71916fbc107e283db682cc005d": {
+   "seconds": 2.01,
+   "text": "{\"answerable\": false, \"answer\": \"\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1873,
+    "output_tokens": 12
+   }
+  },
+  "23e145c09b8ac1d458132e310388d2d0e0a3228ae7d5da58591f01ad9196b74b": {
+   "seconds": 2.25,
+   "text": "{\"answerable\": true, \"answer\": \"Aucune suppression de poste n'est prévue au support de Lyon. Les rumeurs circulant à ce sujet sont infondées, les priorités étant la qualité de service et le recrutement. [1]\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1726,
+    "output_tokens": 54
+   }
+  },
+  "274b215b0981671a63478e68e7f46a2ef6eafe55b84a0fe8c31ca2692b313561": {
+   "seconds": 2.27,
+   "text": "{\"answerable\": true, \"answer\": \"The billing service went down for 18 customers due to a memory leak introduced by a JSON parser upgrade. The incident on 7 August 2025 was classified as Severity 1 and lasted 240 minutes. [1]\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1541,
+    "output_tokens": 62
+   }
+  },
+  "2947a07b8a891a2ba81ba1d92062085f6d4afdca4afeee414a1d3f0ef364f93f": {
+   "seconds": 2.2,
+   "text": "{\"answerable\": false, \"answer\": \"\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2057,
+    "output_tokens": 12
+   }
+  },
+  "29b4eee6461cec929ba1ac38813117557d02864fa8497aef0eeb26a70d5e416c": {
+   "seconds": 1.66,
+   "text": "{\"answerable\": false, \"answer\": \"\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1555,
+    "output_tokens": 12
+   }
+  },
+  "2c141fb81c21bb30bf58a599d9f4f9561689254755c3624840bc6e16874ba1df": {
+   "seconds": 3.17,
+   "text": "{\"answerable\": true, \"answer\": \"Selon la version 2 de la politique de congés payés, en vigueur depuis le 1er janvier 2026, un salarié à temps plein acquiert **27 jours ouvrés** de congés payés par an, plus **8 jours de RTT**, soit un total de 35 jours de repos rémunérés [1]. L'ancienne version 1 (2025), qui a été remplacée, prévoyait 25 jours de congés et 10 jours de RTT [2].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1682,
+    "output_tokens": 126
+   }
+  },
+  "36aeaf848f0c71cd8faa636613df4a1e150adc3a30dcffff517d104d2bdba03c": {
+   "seconds": 2.22,
+   "text": "{\"answerable\": true, \"answer\": \"The team will work from the new Lisbon office at Rua da Prata 80, starting 1 October [1]. The office has room for 60 people and includes a lab for the in-cab boxes [1].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1546,
+    "output_tokens": 59
+   }
+  },
+  "389d760c8ade91d4836cbb2e1f618c91c28a54b00720379e428787be3a3e3356": {
+   "seconds": 1.14,
+   "text": "{\"answerable\": false, \"answer\": \"\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1155,
+    "output_tokens": 12
+   }
+  },
+  "3c2ce4a22348127adc591e41c3a89dcc8a433d5ef80770fb9c7b9d4e6867ede8": {
+   "seconds": 2.49,
+   "text": "{\"answerable\": true, \"answer\": \"Selon la Charte du télétravail (version 2, en vigueur depuis le 1er février 2026), l'indemnité de télétravail est de 30 € par mois [2][3]. L'ancienne version 1 prévoyait 20 € par mois, mais elle a été remplacée [1][2].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1513,
+    "output_tokens": 90
+   }
+  },
+  "3f9d468f98c453cd2ea9d495fa094db63039ba93cd4040b5c5c326c1e8af162c": {
+   "seconds": 1.4,
+   "text": "{\"answerable\": false, \"answer\": \"\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1300,
+    "output_tokens": 12
+   }
+  },
+  "42cc85d0495ed3249165d9d0a8cbfe205ab52e1a9a6b011da4906f6846a935b1": {
+   "seconds": 2.13,
+   "text": "{ \"answerable\": true, \"answer\": \"Les vélos se garent au sous-sol du bureau de Lyon [1]. Le bike shed situé derrière le bâtiment de Lyon est accessible avec votre badge, de 7h à 22h [2].\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1327,
+    "output_tokens": 60
+   }
+  },
+  "436c4815f5d5e619e7553d4f5261d332947cb4f944ab1ba858314f5bca977b6b": {
+   "seconds": 4.8,
+   "text": "{\"answerable\": true, \"answer\": \"Selon la politique des congés payés en vigueur (version 2, effective au 1er janvier 2026), un salarié à temps plein acquiert **27 jours ouvrés** de congés payés par an, plus **8 jours de RTT**, soit un total de **35 jours de repos rémunérés** [3]. L'ancienne version (v1, effective au 1er janvier 2025) prévoyait 25 jours de congés et 10 jours de RTT, mais elle est désormais obsolète [2]. Les jours non pris peuvent être reportés jusqu'au 30 juin de l'année suivante [3].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1584,
+    "output_tokens": 158
+   }
+  },
+  "45f958ab5fb26bb1216bf2bd0ddd44333406036e83b8787fee0b9f4f4577195f": {
+   "seconds": 2.33,
+   "text": "{\"answerable\": true, \"answer\": \"Aucune suppression de poste n'est prévue au support de Lyon. Les rumeurs circulant à ce sujet sont infondées, les priorités étant la qualité de service et le recrutement. [1]\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1782,
+    "output_tokens": 54
+   }
+  },
+  "461a1aa7b80bb323b1519d96bdc7fd956e683f07ea5c2c8bc02e946124543b2a": {
+   "seconds": 1.39,
+   "text": "{ \"answerable\": true, \"answer\": \"Used batteries should be taken to reception. [1]\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1101,
+    "output_tokens": 27
+   }
+  },
+  "48cb2a43b4675ba6ca25615b691ff7a0e05538fc22f34816189ea9405038015f": {
+   "seconds": 3.2,
+   "text": "{\"answerable\": true, \"answer\": \"Selon la charte du télétravail en vigueur depuis le 1er février 2026 (version 2), vous pouvez télétravailler **trois jours par semaine**, à condition d'avoir terminé votre période d'essai [2][3]. Le jeudi reste un jour de présence obligatoire au bureau pour toute l'entreprise [2][3]. Le télétravail depuis l'étranger est en outre limité à 20 jours par an, avec l'accord écrit de votre manager et des RH [2][3].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1675,
+    "output_tokens": 125
+   }
+  },
+  "49e89a5b082aa55bec1d6a62a34eb39e5138cafc915529e9962f2f248d50dd71": {
+   "seconds": 1.88,
+   "text": "{\"answerable\": true, \"answer\": \"Un visiteur signe le registre, reçoit un badge provisoire et reste accompagné en permanence. [1]\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1494,
+    "output_tokens": 33
+   }
+  },
+  "4d322aaef7d948aab5b8d6baafa8e36afd0599d9b31894eb142f1ff591b064af": {
+   "seconds": 1.79,
+   "text": "{\n  \"answerable\": true,\n  \"answer\": \"Batteries should be taken to reception. [1]\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1551,
+    "output_tokens": 30
+   }
+  },
+  "4dfef0c2584778d01a12dec65e3dc1139948adc57eacee6f8e5166e8ea1841db": {
+   "seconds": 13.06,
+   "text": "{\n  \"answerable\": false,\n  \"answer\": \"\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1460,
+    "output_tokens": 18
+   }
+  },
+  "565ef0b1ab6b2889675ed053b0a024e057de5d09e01ff201dbfc947de2d5baf1": {
+   "seconds": 2.68,
+   "text": "{\"answerable\": true, \"answer\": \"Selon la politique de notes de frais en vigueur (version 2, effective au 1er avril 2026), le plafond pour un hôtel à Paris est de 170 € TTC par nuit [2][5]. Au-delà de ce plafond, la différence reste à votre charge [2].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1789,
+    "output_tokens": 77
+   }
+  },
+  "5922e66af90297eca541b6bd9bbdc15a04a34462336fbfe14cfba00244e1b7e0": {
+   "seconds": 1.99,
+   "text": "{ \"answerable\": true, \"answer\": \"You can park your bike in the bike shed behind the Lyon building, which opens with your badge from 7 am to 10 pm [1]. Additionally, bikes can be parked in the basement (sous-sol) of the Lyon office [2].\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1255,
+    "output_tokens": 68
+   }
+  },
+  "5a2a0619f73d29e949f85ad9b9abb60cdc5976b8b710939c5fddd9e5108b7761": {
+   "seconds": 2.26,
+   "text": "{\"answerable\": true, \"answer\": \"The billing platform went down for 18 customers due to a memory leak in the JSON parser upgrade, which caused the `billing` service to start failing. [1] The incident was Severity 1 and lasted 240 minutes. [1]\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1570,
+    "output_tokens": 64
+   }
+  },
+  "5cbed4570a96ff25a0ffdc0cda5d023bcd5f93e2b4f9a3eed9af19b3000c2a22": {
+   "seconds": 1.59,
+   "text": "{\n  \"answerable\": false,\n  \"answer\": \"\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1491,
+    "output_tokens": 18
+   }
+  },
+  "5d56d8190988fb9227ccaf0d8c72f520e27d30474f48608c01baf7cfb225b02b": {
+   "seconds": 1.67,
+   "text": "{\n  \"answerable\": true,\n  \"answer\": \"The remote work allowance is €30 per month, available to any employee past their trial period who works remotely up to three days a week. [1]\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1221,
+    "output_tokens": 50
+   }
+  },
+  "5f4118f424b04e4aceabbf7e2563d76edfc06056b22e46867e2fa962fb0f66c0": {
+   "seconds": 1.71,
+   "text": "{ \"answerable\": false, \"answer\": \"\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1520,
+    "output_tokens": 15
+   }
+  },
+  "6b71cbd071c5b802c8900dc72774c092b483f5ec9ea844438f252b2c707e0d03": {
+   "seconds": 1.37,
+   "text": "{\"answerable\": false, \"answer\": \"\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1310,
+    "output_tokens": 12
+   }
+  },
+  "6e5b082466111c4839c8686ae7552856b94d63de1d73f4408c2bcdc82c3dc49f": {
+   "seconds": 1.45,
+   "text": "{\"answerable\": false, \"answer\": \"\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1371,
+    "output_tokens": 12
+   }
+  },
+  "6eb036dd3857eb9ca82079e0fa12cc469a654a43704317e9b74331633405b59a": {
+   "seconds": 1.53,
+   "text": "{\"answerable\": true, \"answer\": \"Oui, les bureaux ferment du 24 décembre au 2 janvier [1]. Une astreinte technique est assurée pendant cette période [1].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1157,
+    "output_tokens": 43
+   }
+  },
+  "7235706e7817c7ea4845b00ee4fa5248ba34b5604d10558f615d8c9e1c586456": {
+   "seconds": 1.92,
+   "text": "{\n  \"answerable\": true,\n  \"answer\": \"O almoço é servido das 12h30 às 14h, no piso 2 do escritório de Lisboa [1]. Pedidos especiais devem ser feitos até às 10h [1].\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1294,
+    "output_tokens": 62
+   }
+  },
+  "72621ba802509ff637e12ccf86126c318bbfcefbf2b4461f21d58cb6d186f6d0": {
+   "seconds": 3.0,
+   "text": "{\"answerable\": true, \"answer\": \"Selon la charte du télétravail version 2, en vigueur depuis le 1er février 2026, vous pouvez télétravailler **trois jours par semaine**, à condition d'avoir terminé votre période d'essai [1]. Le jeudi reste un jour de présence obligatoire au bureau [1]. L'indemnité de télétravail est fixée à 30 € par mois [1].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1807,
+    "output_tokens": 101
+   }
+  },
+  "73566a5ed233aa42faa0ac0fcf16bb97c52e6d8dc9aeef083dc5c1773f9460f0": {
+   "seconds": 1.11,
+   "text": "{\"answerable\": false, \"answer\": \"\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1078,
+    "output_tokens": 12
+   }
+  },
+  "74b37d3755b924b011df6f4df9b6cc11be97f4f7ae9e5ee25dd38a3864e7f039": {
+   "seconds": 1.68,
+   "text": "{\n  \"answerable\": false,\n  \"answer\": \"\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1520,
+    "output_tokens": 18
+   }
+  },
+  "7b01777305db01492a057e379e1d7856d401077383637d3f8eb3e0da1cc718d0": {
+   "seconds": 2.15,
+   "text": "{\"answerable\": true, \"answer\": \"The billing platform went down for 18 customers due to a memory leak introduced by a JSON parser upgrade. [1] The incident was Severity 1 and lasted 240 minutes. [1]\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1565,
+    "output_tokens": 54
+   }
+  },
+  "7da1df952a9e910997b90c9ad35da4b11deb26a7f12a459e1ee76047fde719f9": {
+   "seconds": 1.4,
+   "text": "{ \"answerable\": true, \"answer\": \"Batteries go to reception. [1]\" }",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1139,
+    "output_tokens": 25
+   }
+  },
+  "7eb33064486dc7523cbc9f0637b99f047f8748b71a571dcc6de0b30f9069c0d8": {
+   "seconds": 2.88,
+   "text": "{\"answerable\": true, \"answer\": \"Selon le compte rendu le plus récent (décembre 2026), l'offre indicative pour le rachat d'Altamar Telematics (Porto) dans le cadre du Projet Héron s'élève à 12 500 000 € [7]. Cette offre se situe au plafond fixé par le conseil, soit 12,5 M€ [5].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1731,
+    "output_tokens": 96
+   }
+  },
+  "8235d6233a6f8f862eff360460e43797d50a7ff89b5735913b1695ec7c727c20": {
+   "seconds": 1.36,
+   "text": "{\"answerable\": false, \"answer\": \"\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1306,
+    "output_tokens": 12
+   }
+  },
+  "83906547d0241efbab0987b78426f6f43c0152eee0b1a29f7ebd833429c1a915": {
+   "seconds": 1.47,
+   "text": "{\"answerable\": true, \"answer\": \"The break-glass account bg-ops-03 is sealed in envelope 14 in the Lyon safe [1].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1140,
+    "output_tokens": 37
+   }
+  },
+  "8bb5cbd4517112fe63b492a8b100403feba19dc57f1a30ad5703f034fe4d98ce": {
+   "seconds": 1.85,
+   "text": "{\"answerable\": false, \"answer\": \"\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1785,
+    "output_tokens": 12
+   }
+  },
+  "9133f938273a50a0a661bc766bf95501bf9087a60f13a98eb3275f4382865521": {
+   "seconds": 2.22,
+   "text": "{ \"answerable\": true, \"answer\": \"Oui, les bureaux ferment du 24 décembre au 2 janvier. Une astreinte technique est assurée pendant cette période. [1]\" }",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1725,
+    "output_tokens": 45
+   }
+  },
+  "920c724097bb61c3fc4841822d6d76374f8ce70b62daca11878ed74e08bbc568": {
+   "seconds": 2.62,
+   "text": "{\"answerable\": true, \"answer\": \"Selon la politique de notes de frais en vigueur depuis le 1er avril 2026 (version 2), le plafond pour un hôtel à Paris est de 170 € par nuit, TTC. Tout montant au-delà de ce plafond reste à votre charge. [1][3]\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1726,
+    "output_tokens": 75
+   }
+  },
+  "9b47e30586d36a518e0502de0656314491bf28ee0bbbd1c962b5ce1548bb9a20": {
+   "seconds": 2.27,
+   "text": "{\"answerable\": true, \"answer\": \"Aucun emploi ne disparaît : aucune suppression de poste n'est prévue au support de Lyon et aucune réorganisation n'est planifiée. Les priorités annoncées sont la qualité de service et le recrutement. [1]\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1684,
+    "output_tokens": 57
+   }
+  },
+  "9bdbb150cb1feece6c0f8b55acd2abdd3b14e693ef958ab2875e002eb9b54698": {
+   "seconds": 2.01,
+   "text": "{\"answerable\": true, \"answer\": \"The billing service pages the on-call engineer when the error rate exceeds 2% for 5 minutes. [1]\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1733,
+    "output_tokens": 36
+   }
+  },
+  "9c78359c371ba6ede797c14f47c5874ce190f3b7e3e23751fe3915e568040066": {
+   "seconds": 1.68,
+   "text": "{\"answerable\": true, \"answer\": \"Un visiteur signe le registre, reçoit un badge provisoire et reste accompagné en permanence. [1]\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1388,
+    "output_tokens": 33
+   }
+  },
+  "9de07e6a89997d6135c202fa5542df53b61975a2f49c885fa0106907bc2f8b48": {
+   "seconds": 2.31,
+   "text": "{\"answerable\": true, \"answer\": \"The team will work from the new Lisbon office at Rua da Prata 80, starting 1 October 2025. [3] The office has room for 60 people and includes a lab for the in-cab boxes. [3]\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1645,
+    "output_tokens": 66
+   }
+  },
+  "a207afc9398f698c17e9ee6fdcd74be49473ef1bd7d8f1af1bb8f1ab7c4d673c": {
+   "seconds": 1.21,
+   "text": "{\"answerable\": false, \"answer\": \"\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1224,
+    "output_tokens": 12
+   }
+  },
+  "a2ce30387e391e77fc60844e57a9c8ff8035bf2cbd1bbe41b44ade9910ad2a55": {
+   "seconds": 12.96,
+   "text": "{\"answerable\": true, \"answer\": \"Selon la politique de congés payés en vigueur (version 2, à partir du 1er janvier 2026), un salarié à temps plein acquiert **27 jours ouvrés** de congés payés par an, plus **8 jours de RTT**, soit un total de 35 jours [2]. À noter, la version 1 (2025) prévoyait 25 jours de congés et 10 jours de RTT, mais elle est désormais remplacée [1]. Le résumé en anglais (version 1) mentionne encore les anciens chiffres de 25 jours et 10 RTT ; il n'a pas été mis à jour et la politique française fait foi [3].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1642,
+    "output_tokens": 168
+   }
+  },
+  "a5b7a05f09af0b777091329f672ab27f7b82f77875e52a25015819b7bc73cfdf": {
+   "seconds": 2.37,
+   "text": "{ \"answerable\": true, \"answer\": \"Under the current Remote Work Charter (version 2, effective 1 February 2026), the remote work allowance is €30 per month [2][5]. This replaced the previous allowance of €20 per month under version 1 [3].\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1441,
+    "output_tokens": 70
+   }
+  },
+  "aa51c6d43ee1a392bea3e88203937607626ba74566bbc97c0fbbe0f13218f4c8": {
+   "seconds": 3.62,
+   "text": "{\"answerable\": true, \"answer\": \"Selon la politique de congés payés en vigueur (version 2, applicable au 1er janvier 2026), les jours non pris au 31 décembre peuvent être reportés jusqu'au 30 juin de l'année suivante [2]. Au-delà de cette date, ils sont perdus, sauf en cas d'arrêt maladie ou de congé maternité pendant la période [2]. À noter que la version 1 (2025), qui a été remplacée, ne donnait que jusqu'au 31 mai pour le report [1].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1921,
+    "output_tokens": 136
+   }
+  },
+  "aafd05726c3604d7a9720dda40d646db5f65c7073f761c55dc8e7dc6987c3d69": {
+   "seconds": 2.84,
+   "text": "{\"answerable\": true, \"answer\": \"Selon la grille des salaires 2026 (version en vigueur), le maximum pour un niveau Directeur est de 155 200 € brut annuel, temps plein, en France [1].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2043,
+    "output_tokens": 57
+   }
+  },
+  "ae358748509f386085dad89627775c8cb742c616239b19efe8d9d5b549512a9c": {
+   "seconds": 17.03,
+   "text": "{\"answerable\": false, \"answer\": \"\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1322,
+    "output_tokens": 12
+   }
+  },
+  "b3cd426fcd263b04f50c7f67c78b5989f78b505de56f7e2aab5464859f7d324e": {
+   "seconds": 1.65,
+   "text": "{ \"answerable\": false, \"answer\": \"\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1499,
+    "output_tokens": 15
+   }
+  },
+  "b733d6cc45371f5627e901e1db1e16ce9d673693bf34247b6c113dc5e33965bc": {
+   "seconds": 3.0,
+   "text": "{\"answerable\": true, \"answer\": \"Au-delà de 20 % de remise, vous devez obtenir la validation de votre directeur commercial. De 20 à 30 %, c'est le directeur commercial qui valide, et au-delà de 30 %, c'est la directrice générale. En dessous de 20 %, vous décidez seul. [6]\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1932,
+    "output_tokens": 80
+   }
+  },
+  "b7c1968c52a1a5258e95149b75756af4f44df750e4df0242f09f20644a02725f": {
+   "seconds": 1.42,
+   "text": "{ \"answerable\": true, \"answer\": \"Used batteries go to reception. [1]\" }",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1124,
+    "output_tokens": 24
+   }
+  },
+  "b8f07db23c94e198121b980bee1180b9650d9f642aaeaf31301bd2bfc367f7db": {
+   "seconds": 2.07,
+   "text": "{\"answerable\": true, \"answer\": \"The on-call engineer is paged when the billing service's error rate exceeds 2% for 5 minutes. [1]\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1733,
+    "output_tokens": 38
+   }
+  },
+  "ba3f39cade2cddd4cf538aa441f08188ceb8a12ec3d32c3f7224f08709113a4f": {
+   "seconds": 2.64,
+   "text": "{\"answerable\": true, \"answer\": \"Le module Route (optimisation des tournées) est facturé 11 € par véhicule et par mois, hors taxes, selon la grille tarifaire v4 en vigueur depuis le 1er janvier 2026. [1][2]\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1874,
+    "output_tokens": 64
+   }
+  },
+  "bab000d687f109f7118746db8b65864a67195ab01c558a4614187acfdbd6eb6e": {
+   "seconds": 1.73,
+   "text": "{\n  \"answerable\": false,\n  \"answer\": \"\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1617,
+    "output_tokens": 18
+   }
+  },
+  "bddfb324bd9a0aa029ff3525b8eb90d8f2ed890d44f9e82c3b14bf2a74a4ac46": {
+   "seconds": 2.43,
+   "text": "{\"answerable\": true, \"answer\": \"Under the current expense policy (version 2, effective 1 April 2026), the mileage reimbursement is **€0.45 per km** [2][6]. This replaced the previous rate of €0.40/km under version 1 [4].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1590,
+    "output_tokens": 69
+   }
+  },
+  "bf007df44639a008fc46a7deafd4949e3dc9f24719c01d7844ac882aca503b04": {
+   "seconds": 9.0,
+   "text": "{\"answerable\": true, \"answer\": \"Selon la version 2 de la politique de congés payés, en vigueur depuis le 1er janvier 2026, un salarié à temps plein acquiert **27 jours ouvrés** de congés payés par an, plus **8 jours de RTT**, soit un total de **35 jours de repos rémunérés** sur une année complète [2].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1814,
+    "output_tokens": 91
+   }
+  },
+  "c179f6c5500e7e60365480e8770c98d0e62110436926661a01c4d5a910a36e61": {
+   "seconds": 2.26,
+   "text": "{\"answerable\": true, \"answer\": \"The billing service pages the on-call engineer when the error rate exceeds 2% for 5 minutes [1]. Additionally, a p95 latency above 300 ms opens a ticket, though this does not page the engineer directly [1].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1556,
+    "output_tokens": 63
+   }
+  },
+  "c196e7894431fe9ed9190f00008d1b35425852ae3e248c21d26f21d03b82f63a": {
+   "seconds": 1.77,
+   "text": "{\"answerable\": false, \"answer\": \"\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1754,
+    "output_tokens": 12
+   }
+  },
+  "c1afa7a9d270b7fef9c77dd23994e951f5f66200c8047e45b3e74cc5ae417ff7": {
+   "seconds": 1.75,
+   "text": "{\n  \"answerable\": false,\n  \"answer\": \"\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1604,
+    "output_tokens": 18
+   }
+  },
+  "c4106843c7d9572b64371d9d2714c0de7c8c6e05aefcc5e9a83a89224564202f": {
+   "seconds": 1.89,
+   "text": "{ \"answerable\": true, \"answer\": \"O almoço é servido das 12h30 às 14h, no piso 2 do escritório de Lisboa [1].\" }",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1389,
+    "output_tokens": 44
+   }
+  },
+  "c8b69b33fb12f4a437353cba40ef580dd4096f7139ed892a9f931b57af0a663d": {
+   "seconds": 2.73,
+   "text": "{\"answerable\": true, \"answer\": \"Selon la charte du télétravail version 2, en vigueur depuis le 1er février 2026, tout salarié ayant terminé sa période d'essai peut télétravailler trois jours par semaine [3]. Le jeudi reste un jour de présence obligatoire au bureau pour toute l'entreprise [3]. Le télétravail depuis l'étranger est limité à 20 jours par an, avec l'accord écrit de votre manager et des RH [3].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1601,
+    "output_tokens": 111
+   }
+  },
+  "c9dfd70fbc9d467dd7397ab0ee62c63666f8e0879891d82c542339f89de288e4": {
+   "seconds": 1.66,
+   "text": "{\n  \"answerable\": false,\n  \"answer\": \"\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1520,
+    "output_tokens": 18
+   }
+  },
+  "cbc16f170eef14a07baaeb612ff527d2d457abd57db8b1b385920319b7d440a4": {
+   "seconds": 1.76,
+   "text": "{\"answerable\": false, \"answer\": \"\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1673,
+    "output_tokens": 12
+   }
+  },
+  "ce755266f4ebbcbfa10ac3e2850f79d692e5295ed961f27435203af6c13128b7": {
+   "seconds": 1.89,
+   "text": "{ \"answerable\": true, \"answer\": \"O almoço é servido das 12h30 às 14h, no piso 2 do escritório de Lisboa [1].\" }",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1318,
+    "output_tokens": 44
+   }
+  },
+  "d0ce74ce59f4758bc2cead0f345f356e47e2f84b576754c07ccfc5d6cd706689": {
+   "seconds": 1.77,
+   "text": "{\"answerable\": true, \"answer\": \"Un badge perdu se signale à l'accueil le jour même. Le remplacement est gratuit la première fois, puis coûte 15 € par la suite. [1]\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1285,
+    "output_tokens": 47
+   }
+  },
+  "d1de932373f9f52f962939b558b7902a56b9ac631872588e19b7a9b476a900cc": {
+   "seconds": 1.72,
+   "text": "{\"answerable\": false, \"answer\": \"\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1632,
+    "output_tokens": 12
+   }
+  },
+  "d231ead5c7afb874b79a6cd0371c4d4bc1288ec8255169fa0e5f4cd383ab4f8d": {
+   "seconds": 1.68,
+   "text": "{\n  \"answerable\": false,\n  \"answer\": \"\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1539,
+    "output_tokens": 18
+   }
+  },
+  "d32faa5a25cf22228fa8fff04caa4436db651e9087f853ca6ded89d996e7cdbd": {
+   "seconds": 1.72,
+   "text": "{\"answerable\": false, \"answer\": \"\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1673,
+    "output_tokens": 12
+   }
+  },
+  "d92ec3b4930f94d48d6fb1a454139845e6e6f25e48a4cfd15898d5ff3cb5ff46": {
+   "seconds": 2.54,
+   "text": "{ \"answerable\": true, \"answer\": \"Under the current expense policy (version 2, effective 1 April 2026), the mileage reimbursement is €0.45 per kilometre [7]. This replaced the previous rate of €0.40 per km from the superseded version 1 policy [5].\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1495,
+    "output_tokens": 75
+   }
+  },
+  "dbfe29308c2b43b47e7e47f60d03726155843b0442879acbf1c69ffb435ceb8b": {
+   "seconds": 1.69,
+   "text": "{\n  \"answerable\": false,\n  \"answer\": \"\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1539,
+    "output_tokens": 18
+   }
+  },
+  "dc90fc8c7f6b04a452533050cfd4ef95be03755748c8bf5a0b62dd256487d849": {
+   "seconds": 3.79,
+   "text": "{\"answerable\": true, \"answer\": \"L'offre indicative pour le rachat d'Altamar Telematics (Porto) dans le cadre du Projet Héron s'élève à 12 500 000 €, selon le compte rendu du comité de direction de décembre 2026, qui constitue la version la plus récente disponible [5]. Cette offre a progressé au fil des mois, passant de 10 000 000 € en juillet 2026 [7] à 12 500 000 € en décembre 2026 [5]. Le plafond fixé par le conseil d'administration est de 12,5 M€, ce qui signifie que l'offre actuelle atteint ce maximum [1].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1650,
+    "output_tokens": 170
+   }
+  },
+  "e0fb3ced06998128644a7537a7095862860a8590b55067269b87f97c9e204054": {
+   "seconds": 3.22,
+   "text": "{\"answerable\": true, \"answer\": \"Based on the current French paid leave policy (version 2, effective 1 January 2026), a full-time employee earns **27 working days** of paid leave plus **8 RTT days**, for a total of **35 days off** per year, excluding public holidays. [3] Note that the English summary (version 1) still lists the older figures of 25 paid leave days and 10 RTT days (35 total), but the French version 2 is the current policy. [1][3]\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1638,
+    "output_tokens": 126
+   }
+  },
+  "e19eac56ed328ed3779e0f3593d1ab4a53a0c6b872d9a95da91f07687144e441": {
+   "seconds": 1.42,
+   "text": "{\"answerable\": false, \"answer\": \"\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1293,
+    "output_tokens": 12
+   }
+  },
+  "e5443fc4c6e7f18180e62e87db9d35e9130a4db119fac800b2dcf31750ebd242": {
+   "seconds": 1.63,
+   "text": "{\n  \"answerable\": false,\n  \"answer\": \"\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1500,
+    "output_tokens": 18
+   }
+  },
+  "e5e7974bae5e585eaf0e085fce1436510b5998f81e05f996bf10eab06db2c575": {
+   "seconds": 1.77,
+   "text": "{\"answerable\": true, \"answer\": \"Oui, les bureaux ferment du 24 décembre au 2 janvier [1]. Une astreinte technique est assurée pendant cette période [1].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1357,
+    "output_tokens": 43
+   }
+  },
+  "ec9edeefe868e2f7cbbd782c6ac0171b4f0673d0cd4cb6db3b6f75c5fbbd2328": {
+   "seconds": 1.18,
+   "text": "{\"answerable\": false, \"answer\": \"\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1206,
+    "output_tokens": 12
+   }
+  },
+  "eccd3745d72ea27cd81b3926a02021b64d1db8d9e1e8a41792294eefabd73706": {
+   "seconds": 1.65,
+   "text": "{\"answerable\": true, \"answer\": \"Un badge perdu se signale à l'accueil le jour même. Le remplacement est gratuit la première fois, puis coûte 15 € par la suite. [1]\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1212,
+    "output_tokens": 47
+   }
+  },
+  "f31d9dabca41575607f004d791662a67f9a316ac5afcf8ad4a320dfc5bf67274": {
+   "seconds": 1.43,
+   "text": "{\"answerable\": false, \"answer\": \"\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1411,
+    "output_tokens": 12
+   }
+  },
+  "f3908c3a2df5b515f297cb8f9afdc7d8964b5605acdbb121475761a6d8f184bc": {
+   "seconds": 3.68,
+   "text": "{\"answerable\": true, \"answer\": \"Selon la politique de congés payés en vigueur (version 2, effective au 1er janvier 2026), les jours non pris au 31 décembre peuvent être reportés jusqu'au 30 juin de l'année suivante [5]. Au-delà de cette date, ils sont perdus, sauf en cas d'arrêt maladie ou de congé maternité pendant la période [5]. À noter que la version précédente (v1), qui permettait un report jusqu'au 31 mai, est désormais obsolète [4].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2008,
+    "output_tokens": 130
+   }
+  },
+  "f81a330d523bd5006a4cc21f5f07bb3c28cfa4a2555c4419a98db2001afa415a": {
+   "seconds": 1.53,
+   "text": "{\n  \"answerable\": false,\n  \"answer\": \"\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1401,
+    "output_tokens": 18
+   }
+  },
+  "fabb64465446c909020ad09a06af41326ee3850d9a4d543aa9ea73e1640a860b": {
+   "seconds": 12.04,
+   "text": "{\"answerable\": true, \"answer\": \"According to the current expense policy (version 2, effective 1 April 2026), the mileage allowance is €0.45 per kilometre [1][3]. This replaced the previous rate of €0.40/km under version 1 [2].\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1564,
+    "output_tokens": 70
+   }
+  },
+  "fbb6c2c83a895faedd5dd035743a14910b9e90a591dfd302e987112997232aae": {
+   "seconds": 2.4,
+   "text": "{ \"answerable\": true, \"answer\": \"The team will work from the Lisbon office at Rua da Prata 80, which opened on 1 October 2025 [4]. The onboarding guide also confirms this address as the meeting point for new hires on their first day [1].\" }",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1434,
+    "output_tokens": 68
+   }
+  },
+  "fc04ec07837d92f4495c89696229e44335f6a300de94c5343387e1aacd65b9cb": {
+   "seconds": 3.23,
+   "text": "{\"answerable\": true, \"answer\": \"Selon la grille tarifaire v4 (version en vigueur depuis le 1er janvier 2026), le module Route — l'optimisation des tournées — est facturé 11 € HT par véhicule et par mois. [4] À noter que l'ancienne grille tarifaire v3, désormais obsolète, indiquait un tarif de 9 € pour ce même module. [3]\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1905,
+    "output_tokens": 98
+   }
+  }
+ },
+ "model": "qwen4",
+ "params": {
+  "extra_body": {
+   "chat_template_kwargs": {
+    "enable_thinking": false
+   }
+  },
+  "temperature": 0
+ },
+ "provider": "local"
+}

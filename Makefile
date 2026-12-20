@@ -33,6 +33,7 @@ verify-corpus:
 ## evals: replay the recorded evaluations; fails on any leak or a stale report
 evals:
 	$(UV) rag eval report --check
+	$(UV) rag eval report --check --dir evals/hard
 
 web-check:
 	npm --prefix web run check

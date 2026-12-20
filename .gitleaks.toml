@@ -15,7 +15,7 @@ paths = ['''^data/corpus/manifest\.json$''']
 # generic API key rule reads as a key.
 [[allowlists]]
 description = "Judgment digests in the Ragas scores"
-paths = ['''^evals/judgments/ragas\.json$''']
+paths = ['''^evals/(hard/)?judgments/ragas\.json$''']
 regexes = ['''"key": "[0-9a-f]{16}"''']
 regexTarget = "line"
 condition = "AND"

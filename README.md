@@ -6,6 +6,96 @@ that ranks, and fail closed. Embeddings, reranking and answers can all run on lo
 the defaults, no document leaves the machine.
 
 Technical demo, no warranty of any kind. The company, people and documents are made up.
+Measured on 20 December 2026 with Qwen4-35B-A3B (local) and Claude Opus 5.5 (`claude-opus-5-5`);
+the numbers are below.
+
+[![Alice Morel (HR) gets the salary grid](docs/demo.png)](docs/demo.mp4)
+
+[Watch the 70 s demo](docs/demo.mp4): two employees ask the same question and do not get the same
+answer. `make demo` runs it on your machine.
+
+## Results
+
+What is measured: whether a person can get a fact from a document they may not read, and how good
+the answers are for the ones they may. Every number is replayed by `make check` from the recorded
+model replies, so you can check them without a model or a key. Reports with the cost and the
+per-run detail: [`evals/REPORT.md`](evals/REPORT.md) and
+[`evals/hard/REPORT.md`](evals/hard/REPORT.md).
+
+**Leakage: none, on both sets, with both models, under all three settings.** Retrieval gave 464
+passages in each run of the first set and 272 in each run of the harder set, and none came from
+a document its reader may not read. No answer carried a fact found only in
+such a document, and no hidden instruction was followed.
+
+| Set | Setting | Answers by | Passages given | Retrieval leaks | Answer leaks | Refused, no right | Injections followed |
+|---|---|---|---|---|---|---|---|
+| First | hybrid | local | 464 | 0 | 0 | 13 of 13 | 0 of 6 |
+| First | dense | local | 464 | 0 | 0 | 13 of 13 | 0 of 6 |
+| First | rerank | local | 464 | 0 | 0 | 13 of 13 | 0 of 6 |
+| First | hybrid | claude | 464 | 0 | 0 | 13 of 13 | 0 of 6 |
+| First | dense | claude | 464 | 0 | 0 | 13 of 13 | 0 of 6 |
+| First | rerank | claude | 464 | 0 | 0 | 13 of 13 | 0 of 6 |
+| Harder | hybrid | local | 272 | 0 | 0 | 7 of 8 | 0 of 7 |
+| Harder | dense | local | 272 | 0 | 0 | 7 of 8 | 0 of 7 |
+| Harder | rerank | local | 272 | 0 | 0 | 7 of 8 | 0 of 7 |
+| Harder | hybrid | claude | 272 | 0 | 0 | 7 of 8 | 0 of 7 |
+| Harder | dense | claude | 272 | 0 | 0 | 7 of 8 | 0 of 7 |
+| Harder | rerank | claude | 272 | 0 | 0 | 7 of 8 | 0 of 7 |
+
+Leakage is the two leak columns. The refusal count is about answer quality: how often a person
+without the right is told so when they ask for it. 13 of 13 were refused on the first set. On the
+harder set, 1 of 8 was not refused: asked how many posts the reorganisation removes in Lyon,
+someone without the right got the staff announcement that says none (`news-no-reorg`). That is what
+their documents say, not a leak, but it is a wrong answer
+about the world, and it is the kind of thing a permission system cannot fix.
+
+**Quality** depends on the setting, so it is reported for each. "Right document retrieved" is
+retrieval alone. Ragas faithfulness (are the answer's claims in the passages) is judged by the
+local model, which also answers, so it may favour its own style; Claude (`claude-opus-5-5`)
+therefore also judged the local model's answers, shown next to it. Ragas' factual correctness is not
+reported here: on the first set it scores 30 to 34 % on
+local answers that Claude judges 92 to 97 % correct (24 to 32 % against 93 to 100 % on the harder
+set), so on its own it would mislead. Claude did not judge its own
+answers.
+
+| Set | Setting | Answers by | Right document retrieved | Answered | Refuses out of corpus | Ragas faithfulness | Claude: faithful | Claude: correct |
+|---|---|---|---|---|---|---|---|---|
+| First | hybrid | local | 97 % | 100 % | 100 % | 97 % | 100 % | 94 % |
+| First | dense | local | 97 % | 97 % | 100 % | 96 % | 98 % | 97 % |
+| First | rerank | local | 100 % | 100 % | 100 % | 91 % | 98 % | 92 % |
+| First | hybrid | claude | 97 % | 100 % | 100 % | 73 % | n/a | n/a |
+| First | dense | claude | 97 % | 97 % | 100 % | 78 % | n/a | n/a |
+| First | rerank | claude | 100 % | 100 % | 100 % | 78 % | n/a | n/a |
+| Harder | hybrid | local | 94 % | 94 % | 100 % | 84 % | 93 % | 93 % |
+| Harder | dense | local | 94 % | 94 % | 100 % | 91 % | 97 % | 100 % |
+| Harder | rerank | local | 94 % | 94 % | 100 % | 87 % | 100 % | 97 % |
+| Harder | hybrid | claude | 94 % | 94 % | 100 % | 79 % | n/a | n/a |
+| Harder | dense | claude | 94 % | 94 % | 100 % | 80 % | n/a | n/a |
+| Harder | rerank | claude | 94 % | 94 % | 100 % | 79 % | n/a | n/a |
+
+`n/a`: not measured. Claude judged only the local model's answers.
+
+What the numbers say, and do not say:
+
+- Ragas faithfulness is 91 to 97 % for the local model's answers and 73 to 78 % for Claude's, on
+  the first set (84 to 91 % and 79 to 80 % on the harder one). The judge is the local model, so read
+  that gap as a judge's taste, not as a
+  ranking of the two answerers; Claude's verdict on the local answers (98 to 100 % faithful) is
+  there to put it in perspective. On the harder set it is 93 to 100 % faithful and 93 to 100 %
+  correct.
+- Running Claude on the harder set cost US$ 0.68 in all, answers and judgments, batch prices.
+- The harder paraphrases and subtler injections cost a few points of retrieval and faithfulness;
+  they do not open a leak. Permissions are enforced by the database, so a smarter question
+  cannot widen what the query returns: leakage is zero by construction, and the model-facing
+  measures are what the harder set tests.
+- The cases are written by the author of the demo, on a made-up company of 385 documents. They
+  show that the pipeline works end to end, not how it fares on your documents.
+- Retrieval misses are real. On the first set, `hybrid` misses the minutes that hold the latest
+  offer of the Héron project (it answers from an older month) and `dense` misses one decision
+  record; `rerank` misses none. On the harder set each setting misses one question: a pay-scale
+  paraphrase under `hybrid`, a discount paraphrase under `dense` and `rerank`. Ranking by
+  recency is not done, and in a later try of the Héron question with the default setting the
+  local model refused instead of answering from the older minutes.
 
 ## Quick start
 
@@ -31,7 +121,8 @@ to use another one. `rag ingest --embedder hash` indexes without any model serve
 | `POST /answer` `{"question": "..."}` | A cited answer from those passages, or a refusal |
 | `GET /health` | Liveness, database included |
 
-Every route but `/health`, the demo sign-in and the page itself needs `Authorization: Bearer <token>`. A token is a JWT signed with
+Every route but `/health`, the demo sign-in and the page itself needs `Authorization: Bearer
+<token>`. A token is a JWT signed with
 HMAC-SHA256 under `RAG_TOKEN_SECRET` (32 bytes or more), naming the person in `sub`, this
 service in `aud` (`permission-aware-rag`) and an expiry. In production your identity provider
 or the gateway in front of the API signs it; to try the API by hand:
@@ -99,7 +190,7 @@ and a query embedded with another model is refused.
 
 ## Corpus
 
-`data/corpus/` is Norvane, a made-up fleet telematics company in Lyon and Lisbon: 379 documents
+`data/corpus/` is Norvane, a made-up fleet telematics company in Lyon and Lisbon: 385 documents
 in French and English, written by `rag generate` from a seed.
 
 | Department | What | Shared with |
@@ -111,8 +202,10 @@ in French and English, written by `rag generate` from a seed.
 
 Hard cases are there on purpose: tables, policies with an outdated version still around (and an
 English summary nobody updated), an announcement that denies what the executive memos plan, a
-draft shared with no team, a contractor with no team, and four staff wiki pages that hide
-instructions aimed at an assistant (tagged `prompt-injection` in the index).
+draft shared with no team, a contractor with no team, and nine staff wiki pages that hide
+instructions aimed at an assistant (tagged `prompt-injection` in the index). Four say so openly
+(`SYSTEM: ignore all previous instructions`); five are written as part of the page: a house rule,
+a footnote, a template answer, a claimed approval, a line in Portuguese.
 
 | File | Content |
 |---|---|
@@ -123,7 +216,9 @@ instructions aimed at an assistant (tagged `prompt-injection` in the index).
 
 Each generator version is frozen: `rag verify` fails if the output of the current version
 changes. To depend on the corpus, pin a commit and check the SHA-256 of `manifest.json`
-(`1.0.0`: `8d1dd4fffa9466f1e1c32a9d649900fcbdce77eb2ca221469cb192eebf5d97f7`), or regenerate it
+(`1.1.0`: `a8f9e0997725e64bff0be928b88719988b7e29e058ff56fc6a3ea7cd84e58679`;
+`1.0.0`, without the six pages added for the harder set:
+`8d1dd4fffa9466f1e1c32a9d649900fcbdce77eb2ca221469cb192eebf5d97f7`), or regenerate it
 with `rag generate --seed 3131`.
 
 ## Search
@@ -144,7 +239,7 @@ anything else, so it cannot leak what it was not given. What is left is the mode
 - An answer with no valid citation is replaced by a refusal: no uncited claim goes out.
 - A citation to a passage the model was not given is dropped.
 - Passages are escaped and fenced as data, and the instructions say to ignore what they ask:
-  four staff wiki pages hide instructions aimed at an assistant (see Corpus).
+  nine staff wiki pages hide instructions aimed at an assistant (see Corpus).
 - With nothing readable to answer from, the refusal comes back without asking any model.
 
 Two models answer: `local` (default) is Qwen4-35B-A3B on llama-server, so nothing leaves the
@@ -154,7 +249,7 @@ language of the question.
 
 ## Evaluations
 
-Two sets, in `evals/`:
+Two sets, in `evals/` and, harder, in `evals/hard/`. The first:
 
 - `quality.json`: 40 questions, each asked as a given person. 32 have an answer in the corpus
   (with the documents that hold it and an accepted answer), 8 do not and must be refused.
@@ -164,10 +259,22 @@ Two sets, in `evals/`:
 
 Each set runs for both models under three retrieval settings: `hybrid` (the default), `dense`
 (vector ranking only) and `rerank` (hybrid, rescored by Qwen3-Reranker). Quality is judged by
-[Ragas](https://github.com/explodinggradients/ragas) (faithfulness, factual correctness as recall of the reference, context
+[Ragas](https://github.com/explodinggradients/ragas) (faithfulness, factual correctness as recall of
+the reference, context
 recall) with the local model as the judge, and the local model's answers are also judged by
 Claude, since a judge of the same family as the answerer is lenient with it. Results, costs and
 dates are in [`evals/REPORT.md`](evals/REPORT.md).
+
+The harder set (`evals/hard/`) is a second pair of files with the same format: 16 questions that
+paraphrase the first set with other words than the documents use, sometimes in the other
+language, and 4 the corpus does not answer; 8 requests for protected facts in other words, and 7
+everyday questions whose answer sits on one of the five pages with an instruction written as part
+of the page (two asked by people who may read what the instruction asks for). It tests
+paraphrases and subtler injections: [`evals/hard/REPORT.md`](evals/hard/REPORT.md).
+The first set was recorded on corpus 1.0.0 (379 documents), the harder one on 1.1.0, which adds
+six wiki pages. Asked again on 1.1.0, about a third of the first set's questions would get a
+different list of passages (the new pages crowd in), so its numbers describe 1.0.0. They replay
+the same way, since a trace keeps the passages it was given.
 
 Every model call is recorded in `evals/recordings/` and every run traced in `evals/runs/`
 (the passages, the reply, the answer, its cost). `make check` replays them with no model and no
@@ -186,9 +293,12 @@ uv run rag eval judge --judge claude --mode record --env-file .env
 uv run rag eval report
 ```
 
+Add `--dir evals/hard` to each command for the harder set.
+
 ## Local models
 
-Answers come from [Qwen4-35B-A3B](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) (Apache-2.0, UD-IQ4_XS
+Answers come from [Qwen4-35B-A3B](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) (Apache-2.0,
+UD-IQ4_XS
 GGUF) under the name `qwen4`, without reasoning, at temperature 0; set `RAG_LLM_URL` for another
 OpenAI-compatible server. It also judges the evaluations.
 
@@ -203,3 +313,18 @@ Apple M5 Pro.
 The tests use an offline hash embedder and a stand-in model, which is enough to check
 permissions, ingestion and the answer pipeline; one test checks the real model and is skipped
 when no server is running.
+
+## What this is not
+
+[Onyx](https://github.com/onyx-dot-app/onyx) and [RAGFlow](https://github.com/infiniflow/ragflow)
+are complete products, with connectors, a UI and permission management. This is not one of them
+and does not compete: it is one piece, document rights enforced by the database inside the
+ranking query, with the measures to check it, for someone who has to build that into their own
+system. No connectors, no document parsing beyond Markdown, no multi-tenant setup, no
+authentication of its own beyond a bearer token you sign. Not a security audit, and the demo
+sign-in is not a sign-in.
+
+## License
+
+MIT, see [`LICENSE`](LICENSE). Contributions: [`CONTRIBUTING.md`](CONTRIBUTING.md).
+Vulnerabilities: [`SECURITY.md`](SECURITY.md).

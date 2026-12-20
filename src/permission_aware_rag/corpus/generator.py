@@ -12,7 +12,7 @@ from permission_aware_rag.corpus import templates as t
 from permission_aware_rag.corpus.model import Document, Team, User
 from permission_aware_rag.corpus.people import TEAMS, draw_people
 
-GENERATOR_VERSION = "1.0.0"
+GENERATOR_VERSION = "1.1.0"
 """Bump on any change to the output. Downstream projects pin this version."""
 
 DEFAULT_SEED = 3131
@@ -60,6 +60,7 @@ def generate(seed: int = DEFAULT_SEED) -> Corpus:
         *t.budgets(rng),
         *t.all_hands(),
         *t.wiki_pages(),
+        *t.hard_wiki_pages(),
         *t.orphan_draft(),
     ]
     ids = [d.id for d in documents]
