@@ -263,10 +263,3 @@ def _ingest(conn: db.Connection, source: Source, embedder: Embedder) -> Report:
             (embedder.model,),
         )
     return report
-
-
-def index_model(conn: db.Connection) -> str | None:
-    """The embedding model the index was built with, if any."""
-    row = conn.execute("SELECT value FROM settings WHERE key = 'embedding_model'").fetchone()
-    conn.commit()
-    return None if row is None else row["value"]

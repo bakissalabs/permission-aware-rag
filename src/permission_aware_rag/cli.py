@@ -1,4 +1,4 @@
-"""Command line: `rag generate | verify | ingest | search`."""
+"""Command line: `rag generate | verify | ingest | search | ask | token | eval`."""
 
 from __future__ import annotations
 
@@ -7,10 +7,13 @@ import json
 import sys
 from pathlib import Path
 
+from permission_aware_rag import auth
+from permission_aware_rag.answer import SETTINGS
 from permission_aware_rag.corpus import files
 from permission_aware_rag.corpus.generator import DEFAULT_SEED, GENERATOR_VERSION, generate
+from permission_aware_rag.llm import SPECS
 
-CORPUS_DIR = Path("data/corpus")
+CORPUS_DIR = files.DEFAULT_DIR
 
 
 def _generate(args: argparse.Namespace) -> int:
@@ -40,7 +43,6 @@ def _verify(args: argparse.Namespace) -> int:
 
 
 def _ingest(args: argparse.Namespace) -> int:
-    # The database and model imports are deferred: `generate` and `verify` need neither.
     from permission_aware_rag import db  # noqa: PLC0415
     from permission_aware_rag.ingest import ingest  # noqa: PLC0415
     from permission_aware_rag.models import embedder  # noqa: PLC0415
@@ -71,6 +73,71 @@ def _search(args: argparse.Namespace) -> int:
     return 0
 
 
+def _ask(args: argparse.Namespace) -> int:
+    from permission_aware_rag import db  # noqa: PLC0415
+    from permission_aware_rag.answer import answer  # noqa: PLC0415
+    from permission_aware_rag.llm import live, load_env_file  # noqa: PLC0415
+    from permission_aware_rag.models import LocalModels, embedder  # noqa: PLC0415
+
+    if args.env_file:
+        load_env_file(args.env_file)
+    with db.connect(db.api_database_url()) as conn:
+        result = answer(
+            conn, args.user, args.question, embedder(args.embedder), live(SPECS[args.provider]),
+            setting=SETTINGS[args.setting], reranker=LocalModels(),
+        )  # fmt: skip
+    print(result.text)
+    for citation in result.citations:
+        hit = citation.hit
+        print(f"  [{citation.n}] {hit.document_id} v{hit.version} ({hit.status}) {hit.title}")
+    return 0
+
+
+def _token(args: argparse.Namespace) -> int:
+
+    print(auth.issue(args.user, auth.secret(), ttl=args.ttl))
+    return 0
+
+
+def _eval_run(args: argparse.Namespace) -> int:
+    from permission_aware_rag import db  # noqa: PLC0415
+    from permission_aware_rag.evals.run import PROVIDERS, Run, execute  # noqa: PLC0415
+    from permission_aware_rag.llm import load_env_file  # noqa: PLC0415
+    from permission_aware_rag.models import LocalModels  # noqa: PLC0415
+
+    if args.env_file:
+        load_env_file(args.env_file)
+    models = LocalModels()
+    with db.connect(db.api_database_url()) as conn:
+        for provider in args.provider or PROVIDERS:
+            for setting in args.setting or SETTINGS:
+                path = execute(conn, Run(provider, setting), args.mode, models, reranker=models)
+                print(f"traced {path}")
+    return 0
+
+
+def _eval_judge(args: argparse.Namespace) -> int:
+    from permission_aware_rag.evals import judge  # noqa: PLC0415
+    from permission_aware_rag.evals.run import ALL_RUNS  # noqa: PLC0415
+    from permission_aware_rag.llm import load_env_file  # noqa: PLC0415
+
+    if args.env_file:
+        load_env_file(args.env_file)
+    runs = tuple(r for r in ALL_RUNS if not args.run or r.name in args.run)
+    if args.judge == "ragas":
+        print(f"scored {judge.ragas(runs)}")
+    else:
+        verdicts = judge.claude_verdicts(judge.judged_by_claude(runs), args.mode)
+        print(f"judged {sum(len(v) for v in verdicts.values())} answers")
+    return 0
+
+
+def _eval_report(args: argparse.Namespace) -> int:
+    from permission_aware_rag.evals import report  # noqa: PLC0415
+
+    return report.write(check=args.check)
+
+
 def main(argv: list[str] | None = None) -> int:
     """Entry point."""
     parser = argparse.ArgumentParser(prog="rag", description=__doc__)
@@ -97,6 +164,44 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_argument("--rerank", action="store_true", help="rescore with the local reranker")
     sub.add_argument("query")
     sub.set_defaults(func=_search)
+
+    sub = commands.add_parser("ask", help="answer a question as one person, with citations")
+    sub.add_argument("--user", required=True, help="directory id, e.g. bruno.leroy")
+    sub.add_argument("--provider", choices=tuple(SPECS), default="local")
+    sub.add_argument("--setting", choices=tuple(SETTINGS), default="hybrid")
+    sub.add_argument("--embedder", choices=("local", "hash"))
+    sub.add_argument("--env-file", type=Path, help="read ANTHROPIC_API_KEY from this file")
+    sub.add_argument("question")
+    sub.set_defaults(func=_ask)
+
+    sub = commands.add_parser("token", help="sign a bearer token for the API")
+    sub.add_argument("user", help="directory id, e.g. bruno.leroy")
+    sub.add_argument("--ttl", type=int, default=auth.DEFAULT_TTL, help="seconds")
+    sub.set_defaults(func=_token)
+
+    evals = commands.add_parser("eval", help="quality and leakage evaluations").add_subparsers(
+        required=True
+    )
+    sub = evals.add_parser("run", help="answer both sets and trace every answer")
+    sub.add_argument("--provider", action="append", choices=tuple(SPECS))
+    sub.add_argument("--setting", action="append", choices=tuple(SETTINGS))
+    sub.add_argument(
+        "--mode", choices=("replay", "record"), default="replay",
+        help="record: call the model for prompts not yet recorded (Claude is billed)",
+    )  # fmt: skip
+    sub.add_argument("--env-file", type=Path, help="read ANTHROPIC_API_KEY from this file")
+    sub.set_defaults(func=_eval_run)
+
+    sub = evals.add_parser("judge", help="score traced answers")
+    sub.add_argument("--judge", choices=("ragas", "claude"), required=True)
+    sub.add_argument("--run", action="append", help="e.g. local-hybrid; all by default")
+    sub.add_argument("--mode", choices=("replay", "record"), default="replay")
+    sub.add_argument("--env-file", type=Path, help="read ANTHROPIC_API_KEY from this file")
+    sub.set_defaults(func=_eval_judge)
+
+    sub = evals.add_parser("report", help="write evals/REPORT.md from the traces")
+    sub.add_argument("--check", action="store_true", help="fail on a leak or a stale report")
+    sub.set_defaults(func=_eval_report)
 
     args = parser.parse_args(argv)
     return int(args.func(args))

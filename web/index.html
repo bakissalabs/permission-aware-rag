@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Ask Norvane's documents</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <div class="brand">
+        <strong>Norvane</strong>
+        <span class="muted">documents assistant</span>
+      </div>
+      <label class="who">
+        <span class="muted">Signed in as</span>
+        <select id="person" aria-label="Person to sign in as"></select>
+      </label>
+    </header>
+
+    <main>
+      <section class="identity" id="identity" aria-live="polite"></section>
+
+      <form id="ask" class="ask">
+        <label for="question" class="sr-only">Question</label>
+        <input id="question" name="question" maxlength="500" autocomplete="off" required
+          placeholder="Ask about leave, prices, runbooks…" />
+        <button type="submit" id="submit">Ask</button>
+      </form>
+      <div class="examples" id="examples"></div>
+
+      <p class="error" id="error" role="alert" hidden></p>
+      <ol class="answers" id="answers" aria-live="polite"></ol>
+    </main>
+
+    <footer class="muted">
+      Technical demo. The company, people and documents are made up. Every answer comes only from
+      the documents the signed-in person may read.
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
