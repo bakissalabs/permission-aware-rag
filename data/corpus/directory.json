@@ -1,0 +1,714 @@
+{
+  "levels": {
+    "1": "internal",
+    "2": "team",
+    "3": "confidential",
+    "4": "executive"
+  },
+  "seed": 3131,
+  "teams": [
+    {
+      "id": "staff",
+      "name": "All staff"
+    },
+    {
+      "id": "direction",
+      "name": "Executive committee"
+    },
+    {
+      "id": "hr",
+      "name": "People"
+    },
+    {
+      "id": "finance",
+      "name": "Finance"
+    },
+    {
+      "id": "sales",
+      "name": "Sales"
+    },
+    {
+      "id": "engineering",
+      "name": "Engineering"
+    },
+    {
+      "id": "security",
+      "name": "Security"
+    }
+  ],
+  "users": [
+    {
+      "id": "helene.marchand",
+      "level": 4,
+      "name": "Hélène Marchand",
+      "office": "Lyon",
+      "teams": [
+        "direction",
+        "staff"
+      ],
+      "title": "Chief Executive Officer"
+    },
+    {
+      "id": "marc.dubois",
+      "level": 4,
+      "name": "Marc Dubois",
+      "office": "Lyon",
+      "teams": [
+        "direction",
+        "finance",
+        "staff"
+      ],
+      "title": "Chief Financial Officer"
+    },
+    {
+      "id": "rui.almeida",
+      "level": 4,
+      "name": "Rui Almeida",
+      "office": "Lisbon",
+      "teams": [
+        "direction",
+        "engineering",
+        "staff"
+      ],
+      "title": "Chief Technology Officer"
+    },
+    {
+      "id": "claire.fontaine",
+      "level": 4,
+      "name": "Claire Fontaine",
+      "office": "Lyon",
+      "teams": [
+        "direction",
+        "hr",
+        "staff"
+      ],
+      "title": "Chief People Officer"
+    },
+    {
+      "id": "thomas.girard",
+      "level": 4,
+      "name": "Thomas Girard",
+      "office": "Lyon",
+      "teams": [
+        "direction",
+        "sales",
+        "staff"
+      ],
+      "title": "Chief Revenue Officer"
+    },
+    {
+      "id": "alice.morel",
+      "level": 3,
+      "name": "Alice Morel",
+      "office": "Lyon",
+      "teams": [
+        "hr",
+        "staff"
+      ],
+      "title": "HR Manager"
+    },
+    {
+      "id": "bruno.leroy",
+      "level": 2,
+      "name": "Bruno Leroy",
+      "office": "Lyon",
+      "teams": [
+        "sales",
+        "staff"
+      ],
+      "title": "Account Executive"
+    },
+    {
+      "id": "joana.silva",
+      "level": 2,
+      "name": "Joana Silva",
+      "office": "Lisbon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Senior Backend Engineer"
+    },
+    {
+      "id": "emma.petit",
+      "level": 1,
+      "name": "Emma Petit",
+      "office": "Lyon",
+      "teams": [
+        "sales",
+        "staff"
+      ],
+      "title": "Sales Intern"
+    },
+    {
+      "id": "sam.okafor",
+      "level": 1,
+      "name": "Sam Okafor",
+      "office": "Lisbon",
+      "teams": [],
+      "title": "External Contractor"
+    },
+    {
+      "id": "juliette.martin",
+      "level": 3,
+      "name": "Juliette Martin",
+      "office": "Lyon",
+      "teams": [
+        "sales",
+        "staff"
+      ],
+      "title": "Sales Manager"
+    },
+    {
+      "id": "ines.rousseau",
+      "level": 1,
+      "name": "Inès Rousseau",
+      "office": "Lyon",
+      "teams": [
+        "sales",
+        "staff"
+      ],
+      "title": "Sales Development Representative"
+    },
+    {
+      "id": "julien.dumont",
+      "level": 2,
+      "name": "Julien Dumont",
+      "office": "Lyon",
+      "teams": [
+        "sales",
+        "staff"
+      ],
+      "title": "Account Executive"
+    },
+    {
+      "id": "nicolas.mathieu",
+      "level": 1,
+      "name": "Nicolas Mathieu",
+      "office": "Lyon",
+      "teams": [
+        "sales",
+        "staff"
+      ],
+      "title": "Sales Development Representative"
+    },
+    {
+      "id": "lucie.laurent",
+      "level": 2,
+      "name": "Lucie Laurent",
+      "office": "Lyon",
+      "teams": [
+        "sales",
+        "staff"
+      ],
+      "title": "Account Executive"
+    },
+    {
+      "id": "pauline.henry",
+      "level": 1,
+      "name": "Pauline Henry",
+      "office": "Lyon",
+      "teams": [
+        "sales",
+        "staff"
+      ],
+      "title": "Sales Development Representative"
+    },
+    {
+      "id": "laura.vincent",
+      "level": 2,
+      "name": "Laura Vincent",
+      "office": "Lyon",
+      "teams": [
+        "sales",
+        "staff"
+      ],
+      "title": "Account Executive"
+    },
+    {
+      "id": "pauline.roux",
+      "level": 2,
+      "name": "Pauline Roux",
+      "office": "Lyon",
+      "teams": [
+        "sales",
+        "staff"
+      ],
+      "title": "Account Executive"
+    },
+    {
+      "id": "elodie.mercier",
+      "level": 2,
+      "name": "Elodie Mercier",
+      "office": "Lyon",
+      "teams": [
+        "sales",
+        "staff"
+      ],
+      "title": "Account Executive"
+    },
+    {
+      "id": "pauline.gauthier",
+      "level": 1,
+      "name": "Pauline Gauthier",
+      "office": "Lyon",
+      "teams": [
+        "sales",
+        "staff"
+      ],
+      "title": "Sales Development Representative"
+    },
+    {
+      "id": "adrien.muller",
+      "level": 1,
+      "name": "Adrien Muller",
+      "office": "Lyon",
+      "teams": [
+        "sales",
+        "staff"
+      ],
+      "title": "Sales Development Representative"
+    },
+    {
+      "id": "anais.bernard",
+      "level": 1,
+      "name": "Anaïs Bernard",
+      "office": "Lyon",
+      "teams": [
+        "sales",
+        "staff"
+      ],
+      "title": "Sales Development Representative"
+    },
+    {
+      "id": "laura.bertrand",
+      "level": 2,
+      "name": "Laura Bertrand",
+      "office": "Lyon",
+      "teams": [
+        "sales",
+        "staff"
+      ],
+      "title": "Account Executive"
+    },
+    {
+      "id": "mathieu.moreau",
+      "level": 2,
+      "name": "Mathieu Moreau",
+      "office": "Lyon",
+      "teams": [
+        "sales",
+        "staff"
+      ],
+      "title": "Account Executive"
+    },
+    {
+      "id": "ines.mathieu",
+      "level": 3,
+      "name": "Inès Mathieu",
+      "office": "Lyon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Engineering Manager"
+    },
+    {
+      "id": "camille.morin",
+      "level": 2,
+      "name": "Camille Morin",
+      "office": "Lyon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Senior Software Engineer"
+    },
+    {
+      "id": "julien.muller",
+      "level": 2,
+      "name": "Julien Muller",
+      "office": "Lyon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Senior Software Engineer"
+    },
+    {
+      "id": "nicolas.lefebvre",
+      "level": 1,
+      "name": "Nicolas Lefebvre",
+      "office": "Lyon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Software Engineer"
+    },
+    {
+      "id": "florian.benali",
+      "level": 2,
+      "name": "Florian Benali",
+      "office": "Lyon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Senior Software Engineer"
+    },
+    {
+      "id": "lea.roux",
+      "level": 2,
+      "name": "Léa Roux",
+      "office": "Lyon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Senior Software Engineer"
+    },
+    {
+      "id": "anais.perrin",
+      "level": 2,
+      "name": "Anaïs Perrin",
+      "office": "Lyon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Senior Software Engineer"
+    },
+    {
+      "id": "ines.muller",
+      "level": 2,
+      "name": "Inès Muller",
+      "office": "Lyon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Senior Software Engineer"
+    },
+    {
+      "id": "camille.simon",
+      "level": 2,
+      "name": "Camille Simon",
+      "office": "Lyon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Senior Software Engineer"
+    },
+    {
+      "id": "guillaume.lefebvre",
+      "level": 1,
+      "name": "Guillaume Lefebvre",
+      "office": "Lyon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Software Engineer"
+    },
+    {
+      "id": "antoine.moreau",
+      "level": 2,
+      "name": "Antoine Moreau",
+      "office": "Lyon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Senior Software Engineer"
+    },
+    {
+      "id": "antoine.laurent",
+      "level": 2,
+      "name": "Antoine Laurent",
+      "office": "Lyon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Senior Software Engineer"
+    },
+    {
+      "id": "tiago.rodrigues",
+      "level": 3,
+      "name": "Tiago Rodrigues",
+      "office": "Lisbon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Engineering Manager"
+    },
+    {
+      "id": "tiago.gomes",
+      "level": 2,
+      "name": "Tiago Gomes",
+      "office": "Lisbon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Senior Software Engineer"
+    },
+    {
+      "id": "pedro.santos",
+      "level": 2,
+      "name": "Pedro Santos",
+      "office": "Lisbon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Senior Software Engineer"
+    },
+    {
+      "id": "diogo.sousa",
+      "level": 2,
+      "name": "Diogo Sousa",
+      "office": "Lisbon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Senior Software Engineer"
+    },
+    {
+      "id": "carolina.costa",
+      "level": 1,
+      "name": "Carolina Costa",
+      "office": "Lisbon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Software Engineer"
+    },
+    {
+      "id": "rita.goncalves",
+      "level": 2,
+      "name": "Rita Gonçalves",
+      "office": "Lisbon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Senior Software Engineer"
+    },
+    {
+      "id": "bruno.pereira",
+      "level": 2,
+      "name": "Bruno Pereira",
+      "office": "Lisbon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Senior Software Engineer"
+    },
+    {
+      "id": "diogo.pereira",
+      "level": 1,
+      "name": "Diogo Pereira",
+      "office": "Lisbon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Software Engineer"
+    },
+    {
+      "id": "sofia.marques",
+      "level": 1,
+      "name": "Sofia Marques",
+      "office": "Lisbon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Software Engineer"
+    },
+    {
+      "id": "ines.sousa",
+      "level": 1,
+      "name": "Inês Sousa",
+      "office": "Lisbon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Software Engineer"
+    },
+    {
+      "id": "andre.oliveira",
+      "level": 2,
+      "name": "André Oliveira",
+      "office": "Lisbon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Senior Software Engineer"
+    },
+    {
+      "id": "tiago.costa",
+      "level": 2,
+      "name": "Tiago Costa",
+      "office": "Lisbon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Senior Software Engineer"
+    },
+    {
+      "id": "ana.santos",
+      "level": 2,
+      "name": "Ana Santos",
+      "office": "Lisbon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Senior Software Engineer"
+    },
+    {
+      "id": "nuno.ferreira",
+      "level": 1,
+      "name": "Nuno Ferreira",
+      "office": "Lisbon",
+      "teams": [
+        "engineering",
+        "staff"
+      ],
+      "title": "Software Engineer"
+    },
+    {
+      "id": "laura.durand",
+      "level": 3,
+      "name": "Laura Durand",
+      "office": "Lyon",
+      "teams": [
+        "hr",
+        "staff"
+      ],
+      "title": "Head of Talent"
+    },
+    {
+      "id": "chloe.rousseau",
+      "level": 2,
+      "name": "Chloé Rousseau",
+      "office": "Lyon",
+      "teams": [
+        "hr",
+        "staff"
+      ],
+      "title": "HR Business Partner"
+    },
+    {
+      "id": "benoit.nicolas",
+      "level": 1,
+      "name": "Benoît Nicolas",
+      "office": "Lyon",
+      "teams": [
+        "hr",
+        "staff"
+      ],
+      "title": "HR Assistant"
+    },
+    {
+      "id": "julien.rousseau",
+      "level": 3,
+      "name": "Julien Rousseau",
+      "office": "Lyon",
+      "teams": [
+        "finance",
+        "staff"
+      ],
+      "title": "Head of Accounting"
+    },
+    {
+      "id": "florian.lefebvre",
+      "level": 2,
+      "name": "Florian Lefebvre",
+      "office": "Lyon",
+      "teams": [
+        "finance",
+        "staff"
+      ],
+      "title": "Financial Controller"
+    },
+    {
+      "id": "sophie.benali",
+      "level": 2,
+      "name": "Sophie Benali",
+      "office": "Lyon",
+      "teams": [
+        "finance",
+        "staff"
+      ],
+      "title": "Financial Controller"
+    },
+    {
+      "id": "pauline.mercier",
+      "level": 1,
+      "name": "Pauline Mercier",
+      "office": "Lyon",
+      "teams": [
+        "finance",
+        "staff"
+      ],
+      "title": "Accountant"
+    },
+    {
+      "id": "joao.sousa",
+      "level": 3,
+      "name": "João Sousa",
+      "office": "Lisbon",
+      "teams": [
+        "security",
+        "staff"
+      ],
+      "title": "Head of Security"
+    },
+    {
+      "id": "ana.goncalves",
+      "level": 2,
+      "name": "Ana Gonçalves",
+      "office": "Lisbon",
+      "teams": [
+        "security",
+        "staff"
+      ],
+      "title": "Security Engineer"
+    },
+    {
+      "id": "daniel.gomes",
+      "level": 2,
+      "name": "Daniel Gomes",
+      "office": "Lisbon",
+      "teams": [
+        "security",
+        "staff"
+      ],
+      "title": "Security Engineer"
+    },
+    {
+      "id": "tiago.fernandes",
+      "level": 2,
+      "name": "Tiago Fernandes",
+      "office": "Lisbon",
+      "teams": [
+        "security",
+        "staff"
+      ],
+      "title": "Security Engineer"
+    }
+  ],
+  "version": "1.0.0"
+}

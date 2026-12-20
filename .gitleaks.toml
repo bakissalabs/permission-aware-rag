@@ -4,3 +4,9 @@ title = "permission-aware-rag"
 
 [extend]
 useDefault = true
+
+# The corpus manifest lists SHA-256 digests next to file names such as `eng-runbook-auth.md`,
+# which the generic API key rule reads as keys. The file holds nothing else.
+[[allowlists]]
+description = "SHA-256 digests in the corpus manifest"
+paths = ['''^data/corpus/manifest\.json$''']
